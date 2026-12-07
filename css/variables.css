@@ -1,0 +1,31 @@
+:root {
+    --brand: #4338ca;
+    --brand-dark: #31269f;
+    --soft: #eeedfd;
+    --ink: #17243b;
+    --muted: #5d6b82;
+    --bg: #f5f7fb;
+    --surface: #fff;
+    --line: #dfe5ef;
+    --green: #146c52;
+    --red: #b42336;
+    --amber: #8a4b0f;
+    --shadow: 0 12px 42px #1b284b08;
+    --radius: 16px;
+    color-scheme: light;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 16px;
+    scroll-padding-top: 72px;
+}
+
+body.dark {
+    --surface: #162238;
+    --bg: #0d1626;
+    --ink: #ecf0f9;
+    --muted: #b2bfd3;
+    --line: #334159;
+    --soft: #292654;
+    --brand: #afa5ff;
+    --brand-dark: #8c7fff;
+    color-scheme: dark;
+}

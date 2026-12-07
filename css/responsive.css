@@ -1,0 +1,219 @@
+@media (max-width: 1280px) {
+    .role-tag,
+    .topbar .account small {
+        display: none;
+    }
+}
+
+@media (max-width: 1050px) {
+    .app-header {
+        display: block;
+        padding: 0;
+        min-height: 0;
+    }
+
+    .topbar {
+        display: flex;
+        align-items: center;
+        padding: 8px 20px;
+        gap: 10px;
+        min-height: 48px;
+        flex-wrap: wrap;
+    }
+
+    .topbar .account {
+        margin-left: auto;
+    }
+
+    .nav-shell {
+        padding: 0 20px 8px;
+        margin: 0;
+    }
+
+    .container {
+        padding: 28px 24px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        gap: 32px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .split,
+    .split.lesson-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .chapter-list {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .auth-layout {
+        gap: 24px;
+    }
+
+    .auth-art {
+        padding: 28px;
+    }
+
+    .footer {
+        margin: 30px 24px 0;
+    }
+
+    .graph-controls {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    .container {
+        padding: 24px 18px;
+    }
+
+    .topbar {
+        padding: 8px 14px;
+        gap: 8px;
+        min-height: 46px;
+    }
+
+    .brand {
+        font-size: 0.96rem;
+    }
+
+    .topbar .account {
+        gap: 6px;
+    }
+
+    .topbar .account .button,
+    .topbar .account button {
+        font-size: 0.78rem;
+        padding: 4px 8px;
+        min-height: 30px;
+    }
+
+    .topbar .account .notification-label {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav-shell {
+        padding: 0 14px 8px;
+    }
+
+    .nav-shell.collapsed {
+        display: none;
+    }
+
+    .nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav a {
+        display: flex;
+    }
+
+    .grid,
+    .grid.two,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 20px 0 38px;
+        gap: 28px;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-art {
+        transform: none;
+    }
+
+    .page-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .section-head {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .auth-layout {
+        grid-template-columns: 1fr;
+        margin: 0;
+    }
+
+    .auth-art {
+        display: none;
+    }
+
+    .graph-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .graph-canvas {
+        height: 280px;
+    }
+
+    .attachments {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .toolbar {
+        align-items: stretch;
+    }
+
+    .toolbar input,
+    .toolbar select {
+        width: 100%;
+    }
+
+    .footer {
+        margin: 28px 18px 0;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .flashcard {
+        font-size: 1.2rem;
+        padding: 24px;
+    }
+
+    .table-wrap table {
+        min-width: 600px;
+    }
+
+    dialog {
+        padding: 20px;
+    }
+
+    .metric {
+        font-size: 1.8rem;
+    }
+
+    .actions .button,
+    .actions button {
+        flex-grow: 1;
+    }
+}

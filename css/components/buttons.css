@@ -1,0 +1,44 @@
+button,
+.button {
+    cursor: pointer;
+    min-height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 10px 17px;
+    background: var(--surface);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1.35;
+}
+
+button:hover,
+.button:hover {
+    border-color: var(--brand);
+    text-decoration: none;
+}
+
+button.primary,
+.button.primary {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: white;
+}
+
+body.dark button.primary,
+body.dark .button.primary {
+    color: #11162c;
+}
+
+button.danger {
+    color: var(--red);
+}
+
+button:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+}

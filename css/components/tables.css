@@ -1,0 +1,35 @@
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.92rem;
+}
+
+td,
+th {
+    text-align: left;
+    padding: 15px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+th {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 650;
+    background: var(--bg);
+}
+
+td .actions {
+    margin: 0;
+    gap: 6px;
+}
+
+td button,
+td .button {
+    font-size: 0.83rem;
+    padding: 7px 10px;
+}

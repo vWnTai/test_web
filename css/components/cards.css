@@ -1,0 +1,138 @@
+.card {
+    padding: 26px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    min-width: 0;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+.metric {
+    font-size: 2.3rem;
+    font-weight: 750;
+    letter-spacing: -0.04em;
+}
+
+.metric-label {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.feature-number {
+    font-size: 2.3rem;
+    color: var(--brand);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.course-visual {
+    height: 112px;
+    background: linear-gradient(120deg, var(--soft), var(--bg));
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    color: var(--brand);
+    font-family: 'Cambria Math', 'Cambria', 'Times New Roman', 'Segoe UI', serif;
+    font-size: 2.5rem;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 11px;
+    border-radius: 24px;
+    background: var(--soft);
+    color: var(--brand);
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.tag.active,
+.tag.graded,
+.tag.published,
+.tag.open,
+.tag.completed {
+    background: #e8f5ee;
+    color: var(--green);
+}
+
+.tag.pending,
+.tag.submitted,
+.tag.draft {
+    background: #fff3dc;
+    color: var(--amber);
+}
+
+.tag.rejected,
+.tag.disabled,
+.tag.closed,
+.tag.cancelled,
+.tag.invalidated {
+    background: #fff0f1;
+    color: var(--red);
+}
+
+.tag.archived {
+    background: #e8ebf2;
+    color: #536176;
+}
+
+.empty {
+    padding: 44px 20px;
+    text-align: center;
+    color: var(--muted);
+}
+
+.empty h2 {
+    color: var(--ink);
+}
+
+.notice {
+    padding: 16px 20px;
+    border-radius: 10px;
+    background: var(--soft);
+    color: var(--brand);
+    margin: 18px 0;
+}
+
+.notice.error {
+    background: #fff0f1;
+    color: var(--red);
+}
+
+.notice.success {
+    background: #e8f5ee;
+    color: var(--green);
+}
+
+.notice.warning {
+    background: #fff3dc;
+    color: var(--amber);
+}
+
+.progress {
+    height: 8px;
+    background: var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress span {
+    display: block;
+    background: var(--brand);
+    height: 100%;
+}
+
+.bar-chart {
+    width: 100%;
+    max-height: 280px;
+}

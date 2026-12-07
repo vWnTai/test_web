@@ -1,0 +1,2034 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "username": "admin.tlu",
+      "fullName": "Nguyễn Minh Quản",
+      "email": "admin@tlu.edu.vn",
+      "role": "admin",
+      "status": "active",
+      "demoPasscode": "admin123",
+      "department": "Phòng Đào tạo — ĐH Thủy Lợi",
+      "createdAt": "2026-09-01T08:00:00+07:00",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "usr-gv-1",
+      "username": "gv.hau",
+      "fullName": "TS. Nguyễn Đức Hậu",
+      "email": "gv.hau@tlu.edu.vn",
+      "role": "teacher",
+      "status": "active",
+      "demoPasscode": "teacher123",
+      "department": "Bộ môn Toán — Giải tích 1",
+      "createdAt": "2026-09-01T08:15:00+07:00",
+      "updatedAt": "2026-12-02T10:30:00+07:00"
+    },
+    {
+      "id": "usr-gv-2",
+      "username": "gv.tho",
+      "fullName": "TS. Nguyễn Hữu Thọ",
+      "email": "gv.tho@tlu.edu.vn",
+      "role": "teacher",
+      "status": "active",
+      "demoPasscode": "teacher123",
+      "department": "Bộ môn Toán — Giải tích 2",
+      "createdAt": "2026-09-01T08:20:00+07:00",
+      "updatedAt": "2026-12-02T10:35:00+07:00"
+    },
+    {
+      "id": "usr-sv-1",
+      "username": "sv.an",
+      "fullName": "Trần Văn An",
+      "email": "sv.an@e.tlu.edu.vn",
+      "role": "student",
+      "status": "active",
+      "demoPasscode": "student123",
+      "department": "Khoa CNTT — Lớp 66CNTT1",
+      "createdAt": "2026-09-05T09:00:00+07:00",
+      "updatedAt": "2026-12-05T14:20:00+07:00"
+    },
+    {
+      "id": "usr-sv-2",
+      "username": "sv.binh",
+      "fullName": "Lê Thị Bình",
+      "email": "sv.binh@e.tlu.edu.vn",
+      "role": "student",
+      "status": "active",
+      "demoPasscode": "student123",
+      "department": "Khoa Cơ khí — Lớp 66CK1",
+      "createdAt": "2026-09-05T09:10:00+07:00",
+      "updatedAt": "2026-12-06T08:45:00+07:00"
+    },
+    {
+      "id": "usr-sv-3",
+      "username": "sv.chi",
+      "fullName": "Phạm Lan Chi",
+      "email": "sv.chi@e.tlu.edu.vn",
+      "role": "student",
+      "status": "pending",
+      "demoPasscode": "student123",
+      "department": "Khoa Điện - Điện tử — Lớp 66DT2",
+      "createdAt": "2026-12-06T20:10:00+07:00",
+      "updatedAt": "2026-12-06T20:10:00+07:00"
+    },
+    {
+      "id": "usr-sv-4",
+      "username": "sv.dung",
+      "fullName": "Hoàng Quốc Dũng",
+      "email": "sv.dung@e.tlu.edu.vn",
+      "role": "student",
+      "status": "rejected",
+      "demoPasscode": "student123",
+      "department": "Chưa xác minh mã sinh viên",
+      "createdAt": "2026-12-04T11:00:00+07:00",
+      "updatedAt": "2026-12-05T09:15:00+07:00"
+    },
+    {
+      "id": "usr-sv-5",
+      "username": "sv.em",
+      "fullName": "Vũ Hải Em",
+      "email": "sv.em@e.tlu.edu.vn",
+      "role": "student",
+      "status": "disabled",
+      "demoPasscode": "student123",
+      "department": "Khoa CNTT — Lớp 66CNTT2",
+      "createdAt": "2026-09-06T08:00:00+07:00",
+      "updatedAt": "2026-11-28T16:00:00+07:00"
+    }
+  ],
+  "students": [
+    {
+      "id": "std-1",
+      "userId": "usr-sv-1",
+      "studentCode": "2451060101",
+      "className": "66CNTT1",
+      "major": "Công nghệ thông tin",
+      "cohort": "K66",
+      "status": "active",
+      "createdAt": "2026-09-05T09:00:00+07:00",
+      "updatedAt": "2026-12-05T14:20:00+07:00"
+    },
+    {
+      "id": "std-2",
+      "userId": "usr-sv-2",
+      "studentCode": "2451020214",
+      "className": "66CK1",
+      "major": "Kỹ thuật Cơ khí",
+      "cohort": "K66",
+      "status": "active",
+      "createdAt": "2026-09-05T09:10:00+07:00",
+      "updatedAt": "2026-12-06T08:45:00+07:00"
+    },
+    {
+      "id": "std-3",
+      "userId": "usr-sv-3",
+      "studentCode": "2451030308",
+      "className": "66DT2",
+      "major": "Kỹ thuật Điện - Điện tử",
+      "cohort": "K66",
+      "status": "active",
+      "createdAt": "2026-12-06T20:10:00+07:00",
+      "updatedAt": "2026-12-06T20:10:00+07:00"
+    },
+    {
+      "id": "std-4",
+      "userId": "usr-sv-5",
+      "studentCode": "2451060199",
+      "className": "66CNTT2",
+      "major": "Công nghệ thông tin",
+      "cohort": "K66",
+      "status": "disabled",
+      "createdAt": "2026-09-06T08:00:00+07:00",
+      "updatedAt": "2026-11-28T16:00:00+07:00"
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-gt1",
+      "code": "MATH101",
+      "title": "Giải tích 1 — Hàm một biến số",
+      "semester": "HK1 2026-2027",
+      "description": "Giới hạn, tính liên tục, phép tính vi phân, tiếp tuyến, tích phân xác định (tổng Riemann) và chuỗi số/chuỗi hàm dành cho sinh viên ĐH Thủy Lợi.",
+      "instructorId": "usr-gv-1",
+      "status": "active",
+      "createdAt": "2026-09-01T09:00:00+07:00",
+      "updatedAt": "2026-12-01T10:00:00+07:00"
+    },
+    {
+      "id": "crs-gt2",
+      "code": "MATH102",
+      "title": "Giải tích 2 — Hàm nhiều biến số",
+      "semester": "HK2 2026-2027",
+      "description": "Mặt bậc hai trong R3, hàm nhiều biến, đạo hàm riêng, gradient, cực trị tự do/Lagrange, tích phân bội hai, trường vectơ và Định lý Green.",
+      "instructorId": "usr-gv-2",
+      "status": "active",
+      "createdAt": "2026-09-02T09:00:00+07:00",
+      "updatedAt": "2026-12-02T11:00:00+07:00"
+    },
+    {
+      "id": "crs-gt1-old",
+      "code": "MATH101-OLD",
+      "title": "Giải tích 1 — Đề cương 2025",
+      "semester": "HK1 2025-2026",
+      "description": "Khóa học lưu trữ của năm học trước dùng để đối chiếu đề cương và giữ lịch sử học liệu.",
+      "instructorId": "usr-gv-1",
+      "status": "archived",
+      "createdAt": "2025-09-01T08:00:00+07:00",
+      "updatedAt": "2026-06-15T17:00:00+07:00"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-gt1-01",
+      "courseId": "crs-gt1",
+      "title": "Chương 1: Giới hạn và tính liên tục của hàm số",
+      "order": 1,
+      "summary": "Hàm sơ cấp, dãy số, giới hạn hàm số, vô cùng bé tương đương và hàm liên tục.",
+      "status": "active",
+      "createdAt": "2026-09-02T08:00:00+07:00",
+      "updatedAt": "2026-11-10T09:00:00+07:00"
+    },
+    {
+      "id": "ch-gt1-02",
+      "courseId": "crs-gt1",
+      "title": "Chương 2: Phép tính vi phân của hàm một biến số",
+      "order": 2,
+      "summary": "Tiếp tuyến và vận tốc, đạo hàm, vi phân, L'Hôpital, khảo sát hàm số, đường cong tham số và tọa độ cực.",
+      "status": "active",
+      "createdAt": "2026-09-02T08:10:00+07:00",
+      "updatedAt": "2026-12-01T10:00:00+07:00"
+    },
+    {
+      "id": "ch-gt1-03",
+      "courseId": "crs-gt1",
+      "title": "Chương 3: Phép tính tích phân",
+      "order": 3,
+      "summary": "Nguyên hàm, tích phân xác định qua tổng Riemann, công thức Newton-Leibniz, tích phân suy rộng và ứng dụng hình học.",
+      "status": "active",
+      "createdAt": "2026-09-02T08:20:00+07:00",
+      "updatedAt": "2026-12-01T10:15:00+07:00"
+    },
+    {
+      "id": "ch-gt1-04",
+      "courseId": "crs-gt1",
+      "title": "Chương 4: Chuỗi số và Chuỗi hàm",
+      "order": 4,
+      "summary": "Chuỗi số dương, chuỗi đan dấu, chuỗi lũy thừa, khai triển Taylor/Maclaurin và chuỗi Fourier.",
+      "status": "active",
+      "createdAt": "2026-09-02T08:30:00+07:00",
+      "updatedAt": "2026-12-01T10:20:00+07:00"
+    },
+    {
+      "id": "ch-gt2-01",
+      "courseId": "crs-gt2",
+      "title": "Chương 1: Mặt cong trong R3 & Hàm nhiều biến",
+      "order": 1,
+      "summary": "6 mặt bậc hai, đường mức, đạo hàm riêng và phương trình mặt phẳng tiếp xúc.",
+      "status": "active",
+      "createdAt": "2026-09-03T08:00:00+07:00",
+      "updatedAt": "2026-12-01T11:00:00+07:00"
+    },
+    {
+      "id": "ch-gt2-02",
+      "courseId": "crs-gt2",
+      "title": "Chương 2: Vi phân, Gradient & Cực trị hàm hai biến",
+      "order": 2,
+      "summary": "Vi phân toàn phần, đạo hàm theo hướng, Gradient, hàm hợp/hàm ẩn, cực trị tự do (Hessian) và nhân tử Lagrange.",
+      "status": "active",
+      "createdAt": "2026-09-03T08:10:00+07:00",
+      "updatedAt": "2026-12-01T11:10:00+07:00"
+    },
+    {
+      "id": "ch-gt2-03",
+      "courseId": "crs-gt2",
+      "title": "Chương 3: Tích phân bội hai và Ứng dụng vật lý",
+      "order": 3,
+      "summary": "Tích phân lặp, đổi thứ tự lấy tích phân, khối lượng, trọng tâm và mô-men quán tính.",
+      "status": "active",
+      "createdAt": "2026-09-03T08:20:00+07:00",
+      "updatedAt": "2026-12-01T11:20:00+07:00"
+    },
+    {
+      "id": "ch-gt2-04",
+      "courseId": "crs-gt2",
+      "title": "Chương 4: Trường vectơ, Tích phân đường & Định lý Green",
+      "order": 4,
+      "summary": "Trường lực 2D, tích phân đường loại 2, trường bảo toàn, hàm thế vị và Định lý Green.",
+      "status": "active",
+      "createdAt": "2026-09-03T08:30:00+07:00",
+      "updatedAt": "2026-12-01T11:30:00+07:00"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "les-gt1-01-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-01",
+      "title": "1.1 – 1.3. Hàm số, Giới hạn và Vô cùng bé tương đương",
+      "order": 1,
+      "summary": "Bám sát Chương 1 giáo trình Giải tích 1 (TS. Nguyễn Đức Hậu — ĐH Thủy Lợi): các hàm sơ cấp cơ bản, giới hạn dãy số & hàm số, bảng 11 giới hạn cơ bản và kỹ thuật thay VCB tương đương.",
+      "contentBlocks": [
+        "1. Hàm số một biến số: miền xác định, tính đơn điệu, bị chặn, chẵn/lẻ, tuần hoàn, hàm hợp, hàm ngược và các hàm sơ cấp (lũy thừa, mũ, logarit, lượng giác, lượng giác ngược, hyperbolic sinh/cosh/tanh).",
+        "2. Giới hạn dãy số & hàm số: định nghĩa ε–δ, giới hạn một phía (x → a⁺, x → a⁻), giới hạn tại vô cực và nguyên lý kẹp.",
+        "3. Bảng giới hạn cơ bản: lim(x→0) sin(x)/x = 1; lim(x→∞) (1 + 1/x)^x = e; lim(x→0) (e^x − 1)/x = 1; lim(x→0) ln(1 + x)/x = 1; lim(x→0) ((1 + x)^α − 1)/x = α.",
+        "4. Vô cùng bé (VCB) tương đương khi x → 0: sin x ~ x, tan x ~ x, arcsin x ~ x, arctan x ~ x, 1 − cos x ~ x²/2, e^x − 1 ~ x, ln(1 + x) ~ x, (1 + x)^α − 1 ~ αx."
+      ],
+      "sections": [
+        {
+          "heading": "I. Hàm số một biến số & Hàm Hyperbolic (Mục 1.1, tr.4–8)",
+          "body": "Hàm số y = f(x) xác định trên miền D cho tương ứng mỗi x ∈ D với duy nhất một giá trị y. Ngoài 5 lớp hàm sơ cấp quen thuộc (lũy thừa x^α, mũ a^x, logarit log_a(x), lượng giác và lượng giác ngược), Giải tích đại học bổ sung nhóm hàm Hyperbolic thường gặp trong kỹ thuật thủy lợi và cơ học.",
+          "formula": "sinh x = (e^x − e^(−x)) / 2    |    cosh x = (e^x + e^(−x)) / 2\ntanh x = sinh x / cosh x     |    cosh²x − sinh²x = 1",
+          "note": "Hàm cho theo phương trình tham số x = f(t), y = g(t) và hàm ngược f⁻¹(x) có đồ thị đối xứng qua đường phân giác y = x."
+        },
+        {
+          "heading": "II. Giới hạn dãy số & Bảng giới hạn cơ bản (Mục 1.2 – 1.3, tr.9–15)",
+          "body": "Giới hạn của dãy/hàm số nếu tồn tại là duy nhất. Nguyên lý kẹp (Định lý 3 dãy/hàm): nếu g(x) ≤ f(x) ≤ h(x) trong lân cận x₀ và lim g(x) = lim h(x) = L thì lim f(x) = L. Dưới đây là các giới hạn nền tảng dùng xuyên suốt chương trình:",
+          "formula": "lim (x→0) sin(x)/x = 1            |   lim (x→∞) (1 + 1/x)^x = e\nlim (x→0) (e^x − 1)/x = 1         |   lim (x→0) ln(1 + x)/x = 1\nlim (x→0) ((1 + x)^α − 1)/x = α   |   lim (x→+∞) arctan(x) = π/2"
+        },
+        {
+          "heading": "III. Vô cùng bé (VCB) & Quy tắc thay tương đương (Mục 1.3, tr.16–18)",
+          "body": "Hàm α(x) gọi là vô cùng bé khi x → x₀ nếu lim(x→x₀) α(x) = 0. Hai VCB α(x), β(x) gọi là tương đương (ký hiệu α ~ β) nếu lim α(x)/β(x) = 1. Trong giới hạn dạng thương hoặc tích, ta được phép thay VCB bằng VCB tương đương để khử dạng vô định 0/0.",
+          "formula": "Khi x → 0:\nsin x ~ x      |   tan x ~ x         |   1 − cos x ~ x² / 2\ne^x − 1 ~ x    |   ln(1 + x) ~ x     |   (1 + x)^α − 1 ~ αx",
+          "note": "Cảnh báo hay sai khi thi: KHÔNG tự ý thay VCB tương đương trong tổng hoặc hiệu khi hạng tử bậc thấp bị triệt tiêu (ví dụ tan x − sin x khi x → 0 phải tách thành sin x (1/cos x − 1) ~ x³/2, không thay x − x = 0)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 1.1 (Trực quan hóa giới hạn cơ bản): Khảo sát f(x) = sin(x)/x quanh x = 0",
+          "problem": "Giải thích vì sao hàm f(x) = sin(x)/x không xác định tại x = 0 nhưng vẫn có lim(x→0) sin(x)/x = 1.",
+          "steps": [
+            "Tại x = 0, mẫu số bằng 0 nên trên đồ thị xuất hiện một điểm rỗng (lỗ hổng) tại tọa độ (0, 1).",
+            "Khi kéo thanh trượt điểm a tiến dần về 0 từ bên trái (a = −0.2, −0.05) hoặc bên phải (a = 0.2, 0.05), tung độ f(a) tiến sát 1.000.",
+            "Áp dụng nguyên lý kẹp cos x ≤ sin(x)/x ≤ 1 với x ∈ (−π/2, π/2) \\ {0}, suy ra giới hạn bằng 1."
+          ],
+          "conclusion": "lim (x→0) sin(x)/x = 1 (điểm gián đoạn khử được tại x = 0).",
+          "graphConfig": {
+            "mode": "limit",
+            "presetKey": "sinc",
+            "params": {
+              "a": 0.2,
+              "dx": 0.6
+            },
+            "altText": "Đồ thị f(x) = sin(x)/x có điểm rỗng tại (0, 1) và tiến về 1 từ cả hai phía."
+          }
+        },
+        {
+          "title": "Ví dụ 1.2 (Áp dụng VCB tương đương): Tính L = lim(x→0) (1 − cos 2x) / (x · sin x)",
+          "problem": "Khử dạng vô định 0/0 bằng bảng VCB tương đương khi x → 0.",
+          "steps": [
+            "Bước 1 (Nhận dạng): Thay x = 0 vào tử và mẫu thu được dạng vô định 0/0.",
+            "Bước 2 (Thay VCB tương đương ở tích/thương): Khi x → 0 thì 2x → 0 nên 1 − cos(2x) ~ (2x)²/2 = 2x², còn sin x ~ x.",
+            "Bước 3 (Rút gọn): L = lim(x→0) (2x²) / (x · x) = lim(x→0) 2 = 2."
+          ],
+          "conclusion": "Kết quả: L = 2."
+        }
+      ],
+      "graphConfig": {
+        "mode": "limit",
+        "presetKey": "sinc",
+        "params": {
+          "a": 0.25,
+          "dx": 0.8
+        },
+        "altText": "Đồ thị f(x) = sin(x)/x tiến dần tới 1 khi x tiến tới 0 từ hai phía."
+      },
+      "estimatedMinutes": 30,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-10-01T09:00:00+07:00",
+      "updatedAt": "2026-12-07T09:30:00+07:00"
+    },
+    {
+      "id": "les-gt1-01-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-01",
+      "title": "1.4. Hàm số liên tục và Phân loại điểm gián đoạn",
+      "order": 2,
+      "summary": "Điều kiện liên tục tại một điểm, liên tục trái/phải, 3 loại điểm gián đoạn và Định lý giá trị trung gian chứng minh tồn tại nghiệm (tr.19–22).",
+      "contentBlocks": [
+        "1. Hàm f(x) liên tục tại a khi và chỉ khi tồn tại f(a), tồn tại lim(x→a) f(x) và lim(x→a) f(x) = f(a).",
+        "2. Phân loại điểm gián đoạn: gián đoạn khử được (tồn tại giới hạn hữu hạn nhưng ≠ f(a)), gián đoạn loại 1 (bước nhảy hữu hạn: f(a⁻) ≠ f(a⁺)), gián đoạn loại 2 (ít nhất một giới hạn một phía bằng ∞ hoặc không tồn tại).",
+        "3. Hàm liên tục trên đoạn đóng [a, b] luôn đạt GTLN, GTNN và thỏa Định lý giá trị trung gian (nếu f(a)·f(b) < 0 thì có ít nhất một nghiệm c ∈ (a, b))."
+      ],
+      "sections": [
+        {
+          "heading": "I. Khái niệm liên tục tại điểm & liên tục một phía (tr.19–20)",
+          "body": "Trực quan mà nói, đồ thị hàm liên tục trên khoảng (a, b) có thể vẽ liền một nét bút không nhấc tay. Về giải tích, f(x) liên tục tại x₀ ⇔ f(x) vừa liên tục trái vừa liên tục phải tại x₀.",
+          "formula": "f liên tục tại x₀  ⇔  lim(x→x₀⁻) f(x) = lim(x→x₀⁺) f(x) = f(x₀)"
+        },
+        {
+          "heading": "II. Phân loại điểm gián đoạn & Định lý giá trị trung gian (tr.21–22)",
+          "body": "Khi điều kiện liên tục bị vi phạm tại x₀, ta phân loại điểm gián đoạn dựa vào hai giới hạn trái L⁻ và phải L⁺:\n• Gián đoạn khử được: L⁻ = L⁺ hữu hạn nhưng khác f(x₀) (hoặc f(x₀) chưa xác định, như sin(x)/x tại 0).\n• Gián đoạn loại 1 (bước nhảy): L⁻ và L⁺ đều hữu hạn nhưng L⁻ ≠ L⁺.\n• Gián đoạn loại 2: ít nhất một giới hạn một phía không tồn tại hoặc bằng ±∞ (như 1/x tại 0).",
+          "formula": "Định lý Bolzano–Cauchy: f liên tục trên [a, b] và f(a)·f(b) < 0 ⇒ ∃ c ∈ (a, b): f(c) = 0"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 1.3 (Đồ thị trực quan điểm gián đoạn loại 1): Hàm phân nhánh tại x = 0",
+          "problem": "Xét hàm f(x) = x² khi x < 0 và f(x) = x + 1 khi x ≥ 0. Kiểm tra tính liên tục tại x = 0.",
+          "steps": [
+            "Giới hạn bên trái: lim(x→0⁻) f(x) = lim(x→0⁻) x² = 0 (biểu diễn bằng vòng tròn rỗng tại (0, 0) trên đồ thị).",
+            "Giới hạn bên phải & giá trị hàm: lim(x→0⁺) f(x) = f(0) = 0 + 1 = 1 (biểu diễn bằng chấm đặc tại (0, 1)).",
+            "Vì lim trái (0) ≠ lim phải (1) nên đồ thị bị đứt gãy một bước nhảy h = 1 tại x = 0."
+          ],
+          "conclusion": "Hàm số gián đoạn loại 1 (bước nhảy = 1) tại x = 0 và liên tục phải tại x = 0.",
+          "graphConfig": {
+            "mode": "tangent",
+            "presetKey": "piecewise",
+            "params": {
+              "a": 0.5,
+              "dx": 0.5
+            },
+            "altText": "Đồ thị hàm phân nhánh có bước nhảy từ (0, 0) lên (0, 1) tại x = 0."
+          }
+        }
+      ],
+      "graphConfig": {
+        "mode": "tangent",
+        "presetKey": "piecewise",
+        "params": {
+          "a": 0.5,
+          "dx": 0.5
+        },
+        "altText": "Đồ thị hàm phân nhánh minh họa điểm gián đoạn loại 1 tại x = 0."
+      },
+      "estimatedMinutes": 25,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-10-04T09:00:00+07:00",
+      "updatedAt": "2026-12-07T09:35:00+07:00"
+    },
+    {
+      "id": "les-gt1-02-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "title": "2.1 – 2.4. Tiếp tuyến, Đạo hàm, Vi phân & Đạo hàm cấp cao",
+      "order": 1,
+      "summary": "Bài giảng trọng tâm Chương 2 (tr.26–33): bài toán tiếp tuyến & vận tốc, đạo hàm một phía, quy tắc tính đạo hàm, vi phân cấp 1 và công thức Leibniz.",
+      "contentBlocks": [
+        "1. Bài toán tiếp tuyến: hệ số góc cát tuyến PQ nối P(a, f(a)) và Q(a + Δx, f(a + Δx)) là m_PQ = [f(a + Δx) − f(a)] / Δx. Khi Δx → 0, cát tuyến hội tụ về tiếp tuyến với hệ số góc m = f'(a).",
+        "2. Phương trình tiếp tuyến tại P(a, f(a)): y = f'(a)(x − a) + f(a). Vận tốc tức thời: v(t) = s'(t).",
+        "3. Vi phân cấp 1: dy = f'(x)dx; xấp xỉ tuyến tính f(x₀ + Δx) ≈ f(x₀) + f'(x₀)Δx.",
+        "4. Đạo hàm cấp cao và công thức Leibniz cho tích hai hàm: (uv)^(n) = Σ C_n^k · u^(k) · v^(n−k)."
+      ],
+      "sections": [
+        {
+          "heading": "I. Bài toán Tiếp tuyến & Vận tốc tức thời (Mục 2.1, Hình 2.1, tr.26)",
+          "body": "Cho đường cong (C): y = f(x) và điểm cố định P(a, f(a)). Lấy điểm lân cận Q(a + Δx, f(a + Δx)) trên (C). Đường thẳng PQ gọi là cát tuyến. Khi Q trượt dọc theo đường cong tiến về P (tức Δx → 0), cát tuyến xoay dần đến vị trí giới hạn gọi là tiếp tuyến của (C) tại P.",
+          "formula": "m_tiếp_tuyến = f'(a) = lim (Δx→0) [f(a + Δx) − f(a)] / Δx\nPhương trình tiếp tuyến tại P(a, f(a)):   y = f'(a)(x − a) + f(a)",
+          "note": "Về mặt vật lý, nếu s = f(t) là quãng đường theo thời gian t thì vận tốc trung bình là Δs/Δt, còn vận tốc tức thời chính là đạo hàm v(t) = s'(t)."
+        },
+        {
+          "heading": "II. Đạo hàm một phía & Quy tắc tính đạo hàm (Mục 2.2, tr.27–30)",
+          "body": "Hàm f(x) có đạo hàm tại x₀ khi và chỉ khi tồn tại đạo hàm bên phải f'₊(x₀), đạo hàm bên trái f'₋(x₀) và f'₊(x₀) = f'₋(x₀). Nếu giới hạn bằng ∞ thì tiếp tuyến vuông góc trục Ox (tiếp tuyến đứng).",
+          "formula": "(u ± v)' = u' ± v'          |   (u·v)' = u'v + uv'\n(u/v)' = (u'v − uv') / v²   |   [f(g(x))]' = f'(g(x)) · g'(x)"
+        },
+        {
+          "heading": "III. Vi phân & Công thức Leibniz đạo hàm cấp cao (Mục 2.3 – 2.4, tr.30–33)",
+          "body": "Hàm f(x) khả vi tại x ⇔ có đạo hàm tại x, khi đó vi phân cấp 1 là dy = f'(x)dx. Vi phân giúp tính gần đúng giá trị hàm quanh x₀ mà không cần máy tính phức tạp. Với đạo hàm cấp n của một tích, ta dùng công thức Leibniz tương tự khai triển nhị thức Newton.",
+          "formula": "Tính gần đúng: f(x₀ + Δx) ≈ f(x₀) + f'(x₀)·Δx\nLeibniz: (u·v)^(n) = Σ (k = 0..n) C_n^k · u^(k) · v^(n−k)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 2.1 (Chuẩn kiểm chứng đồ thị): Tiếp tuyến của f(x) = x² tại a = 1",
+          "problem": "Tìm phương trình tiếp tuyến của parabol y = x² tại P(1, 1) và so sánh với cát tuyến khi Δx = 0.5.",
+          "steps": [
+            "Bước 1: Tính tung độ f(1) = 1² = 1 và đạo hàm f'(x) = 2x ⇒ f'(1) = 2.",
+            "Bước 2: Lập phương trình tiếp tuyến: y = 2(x − 1) + 1 = 2x − 1.",
+            "Bước 3: Với Δx = 0.5, điểm Q(1.5, 2.25) cho cát tuyến có hệ số góc (2.25 − 1)/0.5 = 2.5. Hãy kéo thanh Δx trên đồ thị về sát 0.05 để thấy cát tuyến xanh lá chập khít tiếp tuyến cam!"
+          ],
+          "conclusion": "Tiếp tuyến tại (1, 1) là y = 2x − 1 (hệ số góc 2).",
+          "graphConfig": {
+            "mode": "limit",
+            "presetKey": "x2",
+            "params": {
+              "a": 1,
+              "dx": 0.5
+            },
+            "altText": "Parabol y = x² cùng tiếp tuyến y = 2x − 1 (cam) và cát tuyến Δx = 0.5 (xanh lá)."
+          }
+        },
+        {
+          "title": "Ví dụ 2.2 (Ví dụ 2.8 giáo trình, tr.33): Tính đạo hàm cấp 10 của y = x²·eˣ",
+          "problem": "Áp dụng công thức Leibniz để tính y^(10) và vi phân cấp 10 d¹⁰y.",
+          "steps": [
+            "Đặt u = x² và v = eˣ. Nhận xét: u' = 2x, u'' = 2 và u^(k) = 0 với mọi k ≥ 3; còn v^(m) = eˣ với mọi m.",
+            "Khai triển Leibniz chỉ còn 3 số hạng khác 0 (k = 0, 1, 2): y^(10) = C₁₀⁰·x²·eˣ + C₁₀¹·(2x)·eˣ + C₁₀²·2·eˣ.",
+            "Thay C₁₀⁰ = 1, C₁₀¹ = 10, C₁₀² = 45: y^(10) = eˣ(x² + 20x + 90)."
+          ],
+          "conclusion": "y^(10) = eˣ(x² + 20x + 90) và d¹⁰y = eˣ(x² + 20x + 90) dx¹⁰."
+        }
+      ],
+      "graphConfig": {
+        "mode": "tangent",
+        "presetKey": "x2",
+        "params": {
+          "a": 1,
+          "dx": 0.5
+        },
+        "altText": "Đồ thị f(x) = x² kèm tiếp tuyến y = 2x − 1 tại điểm (1, 1)."
+      },
+      "estimatedMinutes": 35,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-10-10T09:00:00+07:00",
+      "updatedAt": "2026-12-07T10:00:00+07:00"
+    },
+    {
+      "id": "les-gt1-02-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "title": "2.5 – 2.7. Định lý khả vi, Quy tắc L'Hôpital & Khảo sát hàm số",
+      "order": 2,
+      "summary": "Các định lý Fermat, Rolle, Lagrange, Cauchy (tr.33–36), khử vô định bằng L'Hôpital (tr.36–39) và quy trình khảo sát cực trị, điểm uốn, tiệm cận (tr.40–45).",
+      "contentBlocks": [
+        "1. Các định lý giá trị trung bình: Fermat (đạt cực trị trong miền ⇒ f'(x₀) = 0), Rolle (f(a) = f(b) ⇒ ∃c: f'(c) = 0), Lagrange (∃c: f'(c) = [f(b) − f(a)]/(b − a)), Cauchy.",
+        "2. Quy tắc L'Hôpital: dùng đạo hàm tử và mẫu để khử dạng vô định 0/0 và ∞/∞ (các dạng 0·∞, ∞−∞, 1^∞, 0^0, ∞^0 đưa về 0/0 hoặc ∞/∞ trước khi áp dụng).",
+        "3. Khảo sát hàm số: f'(x) > 0 hàm tăng, f'(x) < 0 hàm giảm; f''(x) > 0 đồ thị lõm lên (lồi), f''(x) < 0 lồi lên; điểm đổi dấu f'' là điểm uốn."
+      ],
+      "sections": [
+        {
+          "heading": "I. Định lý Rolle, Lagrange & Ý nghĩa hình học (Mục 2.5, tr.33–36)",
+          "body": "Định lý Lagrange (giá trị trung bình) khẳng định rằng trên một cung trơn nối A(a, f(a)) và B(b, f(b)), luôn tồn tại ít nhất một điểm c ∈ (a, b) mà tiếp tuyến tại đó song song với dây cung AB.",
+          "formula": "Lagrange:  ∃ c ∈ (a, b) sao cho  f'(c) = [f(b) − f(a)] / (b − a)"
+        },
+        {
+          "heading": "II. Quy tắc L'Hôpital khử dạng vô định (Mục 2.6, tr.36–39)",
+          "body": "Khi tính lim(x→a) f(x)/g(x) gặp dạng 0/0 hoặc ∞/∞ (với f, g khả vi trong lân cận a và g'(x) ≠ 0), nếu tồn tại lim f'(x)/g'(x) thì giới hạn ban đầu bằng đúng giới hạn tỷ số đạo hàm đó.",
+          "formula": "lim (x→a) f(x)/g(x) = lim (x→a) f'(x)/g'(x)   (chỉ áp dụng cho 0/0 hoặc ∞/∞)",
+          "note": "Với dạng lũy thừa 1^∞, 0^0, ∞^0 (ví dụ u(x)^v(x)), lấy logarit y = e^(v·ln u) để chuyển về dạng tích 0·∞ rồi đưa về thương 0/0 hoặc ∞/∞."
+        },
+        {
+          "heading": "III. Khảo sát cực trị, điểm uốn & tiệm cận (Mục 2.7, tr.40–45)",
+          "body": "Dấu của f'(x) quyết định chiều biến thiên và cực trị (điểm dừng f'(x) = 0 hoặc không tồn tại f'). Dấu của f''(x) quyết định chiều lõm và điểm uốn. Đường thẳng y = ax + b là tiệm cận xiên khi x → ±∞ nếu a = lim f(x)/x và b = lim [f(x) − ax].",
+          "formula": "Cực đại: f'(x₀) = 0, f''(x₀) < 0   |   Cực tiểu: f'(x₀) = 0, f''(x₀) > 0\nĐiểm uốn: f''(x) đổi dấu khi qua x₀"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 2.3 (Trực quan khảo sát hàm bậc 3): Khảo sát f(x) = x³ − 3x",
+          "problem": "Tìm khoảng tăng/giảm, cực đại, cực tiểu và điểm uốn của f(x) = x³ − 3x.",
+          "steps": [
+            "Đạo hàm cấp 1: f'(x) = 3x² − 3 = 0 ⇔ x = −1 hoặc x = 1.",
+            "Đạo hàm cấp 2: f''(x) = 6x. Tại x = −1: f''(−1) = −6 < 0 ⇒ cực đại (−1, 2). Tại x = 1: f''(1) = 6 > 0 ⇒ cực tiểu (1, −2).",
+            "Giải f''(x) = 0 ⇒ x = 0 và f'' đổi dấu qua 0 ⇒ O(0, 0) là điểm uốn. Kéo điểm a từ −1.5 qua −1, 0, 1 trên đồ thị để quan sát tiếp tuyến nằm ngang (f' = 0) tại hai cực trị!"
+          ],
+          "conclusion": "Cực đại (−1, 2), cực tiểu (1, −2), điểm uốn (0, 0).",
+          "graphConfig": {
+            "mode": "tangent",
+            "presetKey": "cubic",
+            "params": {
+              "a": 1,
+              "dx": 0.4
+            },
+            "altText": "Đồ thị f(x) = x³ − 3x với tiếp tuyến ngang tại cực tiểu (1, −2)."
+          }
+        },
+        {
+          "title": "Ví dụ 2.4 (Quy tắc L'Hôpital): Tính L = lim(x→0) (eˣ − 1 − x) / x²",
+          "problem": "Áp dụng quy tắc L'Hôpital nhiều lần cho dạng 0/0.",
+          "steps": [
+            "Lần 1 (dạng 0/0): Đạo hàm tử và mẫu ⇒ L = lim(x→0) (eˣ − 1) / (2x).",
+            "Lần 2 (vẫn dạng 0/0): Đạo hàm tiếp ⇒ L = lim(x→0) eˣ / 2 = 1/2."
+          ],
+          "conclusion": "Kết quả: L = 1/2."
+        }
+      ],
+      "graphConfig": {
+        "mode": "tangent",
+        "presetKey": "cubic",
+        "params": {
+          "a": 1,
+          "dx": 0.4
+        },
+        "altText": "Đồ thị f(x) = x³ − 3x minh họa cực đại tại x = −1, cực tiểu tại x = 1 và điểm uốn tại (0, 0)."
+      },
+      "estimatedMinutes": 35,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-10-15T09:00:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00"
+    },
+    {
+      "id": "les-gt1-02-03",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "title": "2.8 – 2.9. Đường cong tham số & Đường cong trong tọa độ cực",
+      "order": 3,
+      "summary": "Khảo sát đường cong tham số x = x(t), y = y(t) và đường cong tọa độ cực r = f(θ) (đường tròn, hoa hồng 4 cánh r = a·sin 2θ, cardioid — tr.45–53).",
+      "contentBlocks": [
+        "1. Đường cong tham số x = x(t), y = y(t): đạo hàm theo x là dy/dx = y'(t)/x'(t) (khi x'(t) ≠ 0). Ví dụ giáo trình: parabol x = t² − 2t, y = t + 1; đường tròn đơn vị x = cos t, y = sin t.",
+        "2. Hệ tọa độ cực (r, θ): liên hệ với tọa độ Đề-các bởi x = r·cos θ, y = r·sin θ và r² = x² + y².",
+        "3. Các đường cong cực tiêu biểu (Ví dụ 2.36 – 2.42): đường tròn r = a, đường tròn lệch tâm r = 2cos θ, đường hình tim r = a(1 + cos θ) và đường hoa hồng 4 cánh r = a·sin(2θ)."
+      ],
+      "sections": [
+        {
+          "heading": "I. Đường cong cho bởi phương trình tham số (Mục 2.8, tr.45–48)",
+          "body": "Khi một chất điểm chuyển động trên mặt phẳng theo thời gian t, quỹ đạo được mô tả bởi cặp hàm x = f(t), y = g(t). Đôi khi ta khử t để nhận dạng hình học (Ví dụ 2.29: x = t² − 2t, y = t + 1 cho parabol x = y² − 4y + 3; Ví dụ 2.30: x = cos t, y = sin t cho đường tròn x² + y² = 1).",
+          "formula": "dy/dx = y'(t) / x'(t)      |      d²y/dx² = [y''(t)x'(t) − y'(t)x''(t)] / [x'(t)]³"
+        },
+        {
+          "heading": "II. Hệ tọa độ cực & Đường hoa hồng (Mục 2.9, tr.48–53)",
+          "body": "Mỗi điểm P trên mặt phẳng xác định bởi khoảng cách r đến cực O và góc cực θ tính từ tia Ox. Đường cong r = a·sin(kθ) tạo thành bông hoa có k cánh nếu k lẻ và 2k cánh nếu k chẵn.",
+          "formula": "x = r·cos θ,   y = r·sin θ   |   r² = x² + y²,   tan θ = y/x\nĐường hoa hồng 4 cánh (Ví dụ 2.42):   r = a·sin(2θ)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 2.5 (Ví dụ 2.42 giáo trình, tr.53): Khảo sát đường hoa hồng r = a·sin(2θ)",
+          "problem": "Quan sát tính đối xứng và số cánh của đường cong cực r = a·sin(kθ) khi thay đổi k và bán kính a.",
+          "steps": [
+            "Với k = 2 (số chẵn): khi θ đi từ 0 đến π/2, sin(2θ) tăng từ 0 lên 1 rồi giảm về 0 tạo cánh thứ nhất ở góc phần tư I.",
+            "Khi θ ∈ [π/2, π], r ≤ 0 nên điểm vẽ đối xứng qua gốc O sang góc phần tư IV tạo cánh thứ hai.",
+            "Hoàn thành một vòng θ ∈ [0, 2π] ta được đủ 4 cánh đối xứng nhau qua Ox, Oy và gốc O. Hãy kéo thanh trượt k lên 3, 4, 5 trên đồ thị để thấy số cánh thay đổi!"
+          ],
+          "conclusion": "r = a·sin(2θ) là đường hoa hồng 4 cánh; tổng quát k lẻ có k cánh, k chẵn có 2k cánh.",
+          "graphConfig": {
+            "mode": "polar",
+            "presetKey": "polar-rose",
+            "params": {
+              "a": 2,
+              "b": 0.78,
+              "n": 2
+            },
+            "altText": "Đường hoa hồng bốn cánh r = 2·sin(2θ) trong hệ tọa độ cực."
+          }
+        }
+      ],
+      "graphConfig": {
+        "mode": "polar",
+        "presetKey": "polar-rose",
+        "params": {
+          "a": 2,
+          "b": 0.78,
+          "n": 2
+        },
+        "altText": "Đường hoa hồng cực r = a·sin(kθ) với các vòng tròn tọa độ cực."
+      },
+      "estimatedMinutes": 30,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-10-20T09:00:00+07:00",
+      "updatedAt": "2026-12-07T10:20:00+07:00"
+    },
+    {
+      "id": "les-gt1-03-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-03",
+      "title": "3.1 – 3.7. Tích phân xác định, Tổng Riemann & Ứng dụng hình học",
+      "order": 1,
+      "summary": "Nguyên hàm, phương pháp đổi biến & từng phần, định nghĩa tích phân xác định qua Tổng Riemann, công thức Newton–Leibniz, tích phân suy rộng và diện tích/thể tích.",
+      "contentBlocks": [
+        "1. Tích phân bất định: ∫f(x)dx = F(x) + C với F'(x) = f(x). Hai phương pháp nền tảng: đổi biến số và tích phân từng phần ∫u dv = uv − ∫v du.",
+        "2. Tích phân xác định qua Tổng Riemann: chia [a, b] thành n đoạn nhỏ Δx = (b − a)/n; khi n → ∞ tổng diện tích các hình chữ nhật hội tụ về ∫[a..b] f(x)dx.",
+        "3. Công thức Newton–Leibniz: ∫[a..b] f(x)dx = F(b) − F(a). Ví dụ chuẩn: ∫[0..1] x² dx = 1/3 ≈ 0.3333.",
+        "4. Tích phân suy rộng (cận vô hạn & hàm không bị chặn) và ứng dụng: diện tích S = ∫|f − g|dx, thể tích tròn xoay V = π∫[f(x)]²dx, độ dài cung L = ∫√(1 + f'²)dx."
+      ],
+      "sections": [
+        {
+          "heading": "I. Phương pháp tính nguyên hàm (Mục 3.1 – 3.3)",
+          "body": "Khi gặp hàm hợp f(u(x))·u'(x), dùng phương pháp đổi biến t = u(x). Khi gặp tích đa thức với eˣ, sin x, cos x hoặc ln x, dùng tích phân từng phần (ưu tiên đặt u theo thứ tự: Logarit – Đa thức – Lượng giác – Mũ).",
+          "formula": "Đổi biến: ∫ f(u(x))·u'(x) dx = ∫ f(u) du\nTừng phần: ∫ u dv = u·v − ∫ v du"
+        },
+        {
+          "heading": "II. Tổng Riemann & Công thức Newton–Leibniz (Mục 3.4)",
+          "body": "Ý nghĩa hình học của tích phân xác định với f(x) ≥ 0 là diện tích hình thang cong giới hạn bởi y = f(x), trục Ox và hai đường x = a, x = b. Ta xấp xỉ diện tích này bằng n hình chữ nhật độ rộng Δx = (b − a)/n (Tổng Riemann trung điểm).",
+          "formula": "∫[a..b] f(x) dx = lim (n→∞) Σ (i=1..n) f(c_i)·Δx = F(b) − F(a)",
+          "note": "Trên đồ thị tương tác ở trên, số liệu Sₙ là xấp xỉ số theo quy tắc trung điểm; hãy kéo n từ 4 lên 60 để thấy sai số |Sₙ − I| giảm nhanh về 0!"
+        },
+        {
+          "heading": "III. Tích phân suy rộng & Ứng dụng hình học (Mục 3.5 – 3.7)",
+          "body": "Tích phân suy rộng loại 1 có cận vô hạn ∫[a..+∞] f(x)dx = lim(b→+∞) ∫[a..b] f(x)dx; chuẩn so sánh ∫[1..+∞] dx/x^α hội tụ ⇔ α > 1. Với ứng dụng hình học trên [a, b]:",
+          "formula": "Diện tích phẳng: S = ∫[a..b] |f(x) − g(x)| dx\nThể tích tròn xoay quanh Ox: V_x = π ∫[a..b] [f(x)]² dx\nĐộ dài cung: L = ∫[a..b] √(1 + [f'(x)]²) dx"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 3.1 (Kiểm chứng Tổng Riemann): Tính I = ∫[0..1] x² dx",
+          "problem": "So sánh Tổng Riemann trung điểm (n = 10) với giá trị chính xác Newton–Leibniz.",
+          "steps": [
+            "Bước 1 (Newton–Leibniz): Nguyên hàm của x² là F(x) = x³/3 ⇒ I = F(1) − F(0) = 1/3 ≈ 0.3333.",
+            "Bước 2 (Tổng Riemann trung điểm n = 10): Δx = 0.1, các trung điểm c_i = 0.05, 0.15, ..., 0.95 cho S₁₀ ≈ 0.3325 (sai số chỉ 0.0008).",
+            "Bước 3 (Tương tác): Tăng thanh trượt n lên 50 trên đồ thị để thấy các hình chữ nhật phủ kín hoàn toàn miền dưới parabol."
+          ],
+          "conclusion": "∫[0..1] x² dx = 1/3 ≈ 0.3333.",
+          "graphConfig": {
+            "mode": "integral",
+            "presetKey": "x2",
+            "params": {
+              "a": 0,
+              "b": 1,
+              "n": 10
+            },
+            "altText": "Tổng Riemann 10 hình chữ nhật dưới parabol y = x² trên đoạn [0, 1]."
+          }
+        },
+        {
+          "title": "Ví dụ 3.2 (Tích phân từng phần): Tính J = ∫[0..π/2] x·cos(x) dx",
+          "problem": "Sử dụng công thức tích phân từng phần cho tích đa thức và hàm lượng giác.",
+          "steps": [
+            "Đặt u = x ⇒ du = dx; đặt dv = cos(x)dx ⇒ chọn v = sin(x).",
+            "Áp dụng công thức: J = [x·sin(x)]₀^(π/2) − ∫[0..π/2] sin(x) dx.",
+            "Tính giá trị: (π/2 · 1 − 0) − [−cos(x)]₀^(π/2) = π/2 − (0 − (−1)) = π/2 − 1."
+          ],
+          "conclusion": "Kết quả: J = π/2 − 1 ≈ 0.5708."
+        }
+      ],
+      "graphConfig": {
+        "mode": "integral",
+        "presetKey": "x2",
+        "params": {
+          "a": 0,
+          "b": 1,
+          "n": 10
+        },
+        "altText": "Mô phỏng tổng Riemann với 10 hình chữ nhật dưới đường cong f(x) = x² trên [0, 1]."
+      },
+      "estimatedMinutes": 35,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-11-01T09:00:00+07:00",
+      "updatedAt": "2026-12-07T09:00:00+07:00"
+    },
+    {
+      "id": "les-gt1-04-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-04",
+      "title": "4.1 – 4.7. Chuỗi số, Chuỗi lũy thừa & Khai triển Taylor–Maclaurin",
+      "order": 1,
+      "summary": "Điều kiện hội tụ chuỗi số dương/đan dấu (D'Alembert, Cauchy, Leibniz), bán kính hội tụ chuỗi lũy thừa và trực quan hóa đa thức Maclaurin xấp xỉ sin(x), eˣ.",
+      "contentBlocks": [
+        "1. Chuỗi số Σ u_n: điều kiện cần để hội tụ là lim u_n = 0. Chuỗi điều hòa tổng quát Σ 1/n^α hội tụ ⇔ α > 1.",
+        "2. Các tiêu chuẩn chuỗi số dương: so sánh, D'Alembert (D = lim u_(n+1)/u_n < 1 hội tụ), Cauchy (C = lim ⁿ√u_n < 1 hội tụ). Chuỗi đan dấu: tiêu chuẩn Leibniz.",
+        "3. Chuỗi lũy thừa Σ a_n(x − x₀)^n có bán kính hội tụ R và miền hội tụ quanh x₀.",
+        "4. Khai triển Maclaurin cơ bản: eˣ = Σ xⁿ/n!, sin x = Σ (−1)ⁿ x^(2n+1)/(2n+1)!, cos x = Σ (−1)ⁿ x^(2n)/(2n)!, 1/(1 − x) = Σ xⁿ (|x| < 1)."
+      ],
+      "sections": [
+        {
+          "heading": "I. Chuỗi số & Tiêu chuẩn hội tụ (Mục 4.1 – 4.4)",
+          "body": "Chuỗi số Σ u_n hội tụ về tổng S nếu dãy tổng riêng S_N = u₁ + ... + u_N có giới hạn hữu hạn S. Nếu lim u_n ≠ 0 thì chuỗi chắc chắn phân kỳ.",
+          "formula": "Chuỗi p: Σ 1/n^p hội tụ ⇔ p > 1\nD'Alembert: D = lim (u_(n+1)/u_n) → D < 1 hội tụ, D > 1 phân kỳ\nLeibniz (đan dấu): Σ (−1)^n a_n hội tụ nếu a_n giảm về 0"
+        },
+        {
+          "heading": "II. Khai triển Taylor & Maclaurin (Mục 4.6 – 4.7)",
+          "body": "Khai triển Maclaurin cho phép biểu diễn các hàm siêu việt (sin x, cos x, eˣ) bằng đa thức bậc N quanh x = 0. Bậc N càng lớn, đa thức càng ôm sát đồ thị gốc trên một khoảng rộng hơn.",
+          "formula": "eˣ = 1 + x + x²/2! + x³/3! + ...\nsin x = x − x³/3! + x⁵/5! − x⁷/7! + ...\ncos x = 1 − x²/2! + x⁴/4! − x⁶/6! + ..."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ 4.1 (Trực quan đa thức Maclaurin): Xấp xỉ sin(x) bằng đa thức bậc N",
+          "problem": "So sánh đồ thị y = sin(x) (xanh dương) với đa thức Maclaurin P_N(x) (đỏ đứt nét) khi tăng bậc N.",
+          "steps": [
+            "Với N = 1: P₁(x) = x — chỉ khớp sát sin(x) trong khoảng nhỏ |x| < 0.5 (chính là VCB tương đương sin x ~ x).",
+            "Với N = 3: P₃(x) = x − x³/6 — bắt đầu uốn cong theo đỉnh đầu tiên của sóng sin.",
+            "Với N = 5, 7, 9: kéo thanh trượt Bậc đa thức N trên đồ thị để thấy đường đỏ dần phủ trùng lên toàn bộ chu kỳ sóng sin!"
+          ],
+          "conclusion": "Đa thức Taylor biến hàm siêu việt thành phép cộng/nhân đa thức dễ tính bằng máy tính.",
+          "graphConfig": {
+            "mode": "taylor",
+            "presetKey": "sin",
+            "params": {
+              "a": 1.2,
+              "n": 5
+            },
+            "altText": "Đồ thị sin(x) so sánh với đa thức Maclaurin bậc 5."
+          }
+        }
+      ],
+      "graphConfig": {
+        "mode": "taylor",
+        "presetKey": "sin",
+        "params": {
+          "a": 1.2,
+          "n": 5
+        },
+        "altText": "Đồ thị sin(x) cùng đường xấp xỉ đa thức Maclaurin bậc 5."
+      },
+      "estimatedMinutes": 30,
+      "authorId": "usr-gv-1",
+      "status": "published",
+      "createdAt": "2026-11-12T15:00:00+07:00",
+      "updatedAt": "2026-12-07T16:00:00+07:00"
+    },
+    {
+      "id": "les-gt1-04-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-04",
+      "title": "4.8. Chuỗi Fourier & Phân tích sóng tuần hoàn (Bản nháp)",
+      "order": 2,
+      "summary": "Bài giảng đang biên soạn cho giảng viên kiểm thử luồng lưu nháp → xuất bản trên lesson-editor.",
+      "contentBlocks": [
+        "Biểu diễn hàm tuần hoàn chu kỳ 2π thành tổng điều hòa a₀/2 + Σ(a_n cos nx + b_n sin nx).",
+        "Ứng dụng phân tích phổ tín hiệu và dao động kỹ thuật."
+      ],
+      "graphConfig": {
+        "mode": "taylor",
+        "presetKey": "cos",
+        "params": {
+          "a": 1,
+          "n": 4
+        },
+        "altText": "Mô phỏng sóng tuần hoàn cos(x) trong bản nháp chuỗi Fourier."
+      },
+      "estimatedMinutes": 25,
+      "authorId": "usr-gv-1",
+      "status": "draft",
+      "createdAt": "2026-12-05T15:00:00+07:00",
+      "updatedAt": "2026-12-06T16:00:00+07:00"
+    },
+    {
+      "id": "les-gt2-01-01",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-01",
+      "title": "Bài 1 – 2. Mặt bậc hai trong ℝ³, Hàm nhiều biến, Đạo hàm riêng & Tiếp diện",
+      "order": 1,
+      "summary": "Bám sát Bài số 1 & 2 giáo trình Giải tích 2 (TS. Nguyễn Hữu Thọ — ĐH Thủy Lợi, tr.2–15): 6 mặt bậc hai, đường mức, đạo hàm riêng và phương trình mặt phẳng tiếp xúc.",
+      "contentBlocks": [
+        "1. 6 mặt bậc hai trong Oxyz: Ellipsoid, Hyperboloid 1 tầng & 2 tầng, Mặt nón elliptic, Paraboloid elliptic (z = ax² + by²) và Mặt yên ngựa Paraboloid hyperbolic (z = x² − y²).",
+        "2. Hàm hai biến z = f(x, y): miền xác định D ⊆ ℝ², giới hạn, liên tục, đường mức f(x, y) = c trên Oxy và mặt mức F(x, y, z) = c trong ℝ³.",
+        "3. Đạo hàm riêng: tính ∂z/∂x bằng cách coi y như hằng số và tính ∂z/∂y bằng cách coi x như hằng số; định lý Schwarz f_xy = f_yx.",
+        "4. Mặt phẳng tiếp xúc tại P₀(x₀, y₀, z₀): dạng hiện z − z₀ = f_x(P₀)(x − x₀) + f_y(P₀)(y − y₀); dạng ẩn F(x, y, z) = 0 có vectơ pháp tuyến n = (F_x, F_y, F_z)."
+      ],
+      "sections": [
+        {
+          "heading": "I. Mặt trụ, Mặt tròn xoay & 6 Mặt bậc hai (Bài số 1, tr.3–6)",
+          "body": "Phương trình khuyết 1 biến trong Oxyz là mặt trụ có đường sinh song song trục biến khuyết (ví dụ x²/9 + y²/4 = 1 là trụ elliptic song song Oz; z = x² là trụ parabolic song song Oy). Sáu mặt bậc hai kinh điển cần nhận diện nhanh qua lát cắt:",
+          "formula": "• Ellipsoid: x²/a² + y²/b² + z²/c² = 1\n• Hyperboloid 1 tầng: x²/a² + y²/b² − z²/c² = 1  |  2 tầng: −x²/a² − y²/b² + z²/c² = 1\n• Mặt nón elliptic: x²/a² + y²/b² = z²/c²\n• Paraboloid elliptic: z = ax² + by² (a,b cùng dấu)\n• Paraboloid hyperbolic (Mặt yên ngựa): z = x² − y²"
+        },
+        {
+          "heading": "II. Hàm hai biến, Đường mức & Đạo hàm riêng (Bài số 2, tr.7–12)",
+          "body": "Miền xác định của z = f(x, y) là tập điểm (x, y) ∈ Oxy để biểu thức có nghĩa (ví dụ √(9 − x² − y²) xác định trong hình tròn x² + y² ≤ 9). Đường mức f(x, y) = c là hình chiếu lên Oxy của các lát cắt ngang ở độ cao z = c (giống đường đồng mức trên bản đồ địa hình).\nĐạo hàm riêng f_x(x₀, y₀) chính là độ dốc tiếp tuyến theo phương Ox (cố định y = y₀), còn f_y(x₀, y₀) là độ dốc theo phương Oy (cố định x = x₀).",
+          "formula": "f_x(x, y) = ∂f/∂x = lim(Δx→0) [f(x + Δx, y) − f(x, y)] / Δx\nĐịnh lý Schwarz: nếu f_xy, f_yx liên tục thì f_xy = f_yx"
+        },
+        {
+          "heading": "III. Phương trình Mặt phẳng tiếp xúc (Bài số 2, tr.13–15)",
+          "body": "Hai đường tiếp tuyến theo lát cắt x = x₀ và y = y₀ xác định mặt phẳng tiếp xúc với mặt cong tại P₀(x₀, y₀, z₀).",
+          "formula": "Dạng hiện z = f(x, y):  z − z₀ = f_x(x₀, y₀)(x − x₀) + f_y(x₀, y₀)(y − y₀)\nDạng ẩn F(x, y, z) = 0: F_x(P₀)(x − x₀) + F_y(P₀)(y − y₀) + F_z(P₀)(z − z₀) = 0"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ GT2-1.1 (Bản đồ đường mức Mặt yên ngựa): Khảo sát z = x² − y²",
+          "problem": "Quan sát bản đồ đường mức và mũi tên Gradient của mặt yên ngựa z = x² − y² quanh gốc tọa độ.",
+          "steps": [
+            "Các đường mức x² − y² = c là họ đường hyperbol: vùng màu đỏ/ấm là nơi z > 0 (dọc trục Ox), vùng xanh/lạnh là nơi z < 0 (dọc trục Oy).",
+            "Đạo hàm riêng: z_x = 2x, z_y = −2y ⇒ tại điểm (1, 0.5), z = 0.75 và mặt phẳng tiếp xúc là z = 0.75 + 2(x − 1) − 1(y − 0.5).",
+            "Kéo thanh trượt x₀, y₀ trên bản đồ để thấy mũi tên đỏ ∇z luôn vuông góc với đường mức đi qua điểm đó!"
+          ],
+          "conclusion": "Gốc O(0, 0) là tâm yên ngựa: tăng dọc trục Ox nhưng giảm dọc trục Oy.",
+          "graphConfig": {
+            "mode": "contour",
+            "presetKey": "contour-saddle",
+            "params": {
+              "a": 1,
+              "b": 0.5,
+              "n": 12
+            },
+            "altText": "Bản đồ đường mức dạng hyperbol của mặt yên ngựa z = x² − y² kèm mũi tên Gradient."
+          }
+        },
+        {
+          "title": "Ví dụ GT2-1.2 (Đề tự luyện số 1 – Câu 1, tr.58): Tiếp diện mặt cong ẩn",
+          "problem": "Viết phương trình mặt phẳng tiếp xúc và đường pháp tuyến với mặt cong (S): x³ − 2xyz = 21 tại P(3; 1; 1).",
+          "steps": [
+            "Đặt F(x, y, z) = x³ − 2xyz − 21 = 0. Kiểm tra P(3, 1, 1) thuộc (S): 27 − 6 − 21 = 0 (thỏa).",
+            "Tính các đạo hàm riêng: F_x = 3x² − 2yz, F_y = −2xz, F_z = −2xy.",
+            "Thay P(3, 1, 1): vectơ pháp tuyến n = (25; −6; −6).",
+            "Phương trình mặt phẳng tiếp xúc: 25(x − 3) − 6(y − 1) − 6(z − 1) = 0 ⇔ 25x − 6y − 6z = 63."
+          ],
+          "conclusion": "Tiếp diện: 25x − 6y − 6z = 63; pháp tuyến: (x − 3)/25 = (y − 1)/(−6) = (z − 1)/(−6)."
+        }
+      ],
+      "graphConfig": {
+        "mode": "contour",
+        "presetKey": "contour-saddle",
+        "params": {
+          "a": 1,
+          "b": 0.5,
+          "n": 12
+        },
+        "altText": "Bản đồ đường mức của mặt yên ngựa z = x² − y² kèm vectơ Gradient tại (1, 0.5)."
+      },
+      "estimatedMinutes": 40,
+      "authorId": "usr-gv-2",
+      "status": "published",
+      "createdAt": "2026-11-12T09:00:00+07:00",
+      "updatedAt": "2026-12-07T11:00:00+07:00"
+    },
+    {
+      "id": "les-gt2-02-01",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-02",
+      "title": "Bài 3 – 5. Vi phân, Gradient, Hàm ẩn & Cực trị hàm hai biến",
+      "order": 1,
+      "summary": "Bám sát Bài 3, 4 & 5 giáo trình Giải tích 2 (tr.16–34): vi phân toàn phần, đạo hàm theo hướng & Gradient, đạo hàm hàm hợp/hàm ẩn, cực trị tự do (Hessian) và nhân tử Lagrange.",
+      "contentBlocks": [
+        "1. Vi phân toàn phần: dz = f_x dx + f_y dy. Đạo hàm theo hướng đơn vị u = (u₁, u₂): D_u f = ∇f · u = f_x u₁ + f_y u₂; hàm tăng nhanh nhất theo hướng Gradient ∇f = (f_x, f_y).",
+        "2. Đạo hàm hàm hợp dz/dt = z_x·x'(t) + z_y·y'(t); đạo hàm hàm ẩn từ F(x, y) = 0 là y' = −F_x / F_y.",
+        "3. Cực trị tự do: tìm điểm dừng (f_x = 0, f_y = 0); tính A = f_xx, B = f_xy, C = f_yy và D = AC − B². D > 0, A > 0: cực tiểu; D > 0, A < 0: cực đại; D < 0: yên ngựa.",
+        "4. Cực trị có điều kiện g(x, y) = 0: lập hàm Lagrange L(x, y, λ) = f(x, y) + λ·g(x, y) và giải hệ L_x = 0, L_y = 0, g(x, y) = 0."
+      ],
+      "sections": [
+        {
+          "heading": "I. Vi phân toàn phần, Đạo hàm theo hướng & Gradient (Bài số 3, tr.16–21)",
+          "body": "Trường vô hướng f(x, y) tại điểm P có tốc độ biến thiên theo hướng vectơ đơn vị u là tích vô hướng giữa Gradient ∇f và u. Do D_u f = ‖∇f‖·cos φ nên tốc độ tăng cực đại bằng ‖∇f‖ đạt được đúng theo hướng ∇f, và ∇f luôn vuông góc với đường mức.",
+          "formula": "dz = f_x dx + f_y dy    |    ∇f = (f_x, f_y)\nD_u f = ∇f · u = f_x·u₁ + f_y·u₂   (với ‖u‖ = 1)"
+        },
+        {
+          "heading": "II. Đạo hàm hàm hợp & Đạo hàm hàm ẩn (Bài số 4, tr.22–26)",
+          "body": "Khi các biến trung gian x(t), y(t) phụ thuộc t ta dùng quy tắc dây chuyền. Khi không thể rút y theo x từ F(x, y) = 0 ta tính trực tiếp đạo hàm hàm ẩn bằng tỷ số đạo hàm riêng.",
+          "formula": "Hàm hợp: dz/dt = (∂z/∂x)(dx/dt) + (∂z/∂y)(dy/dt)\nHàm ẩn F(x, y) = 0 ⇒ y'(x) = −F_x / F_y   (F_y ≠ 0)\nHàm ẩn F(x, y, z) = 0 ⇒ z_x = −F_x / F_z,   z_y = −F_y / F_z"
+        },
+        {
+          "heading": "III. Cực trị tự do (Hessian) & Nhân tử Lagrange (Bài số 5, tr.27–34)",
+          "body": "Để tìm cực trị tự do của z = f(x, y), ta giải hệ điểm dừng f_x = 0, f_y = 0 rồi xét biệt thức Hessian D = AC − B² (với A = f_xx, B = f_xy, C = f_yy). Nếu có ràng buộc g(x, y) = 0, ta dùng phương pháp nhân tử Lagrange.",
+          "formula": "• D > 0 và A > 0  ⇒  Cực tiểu địa phương\n• D > 0 và A < 0  ⇒  Cực đại địa phương\n• D < 0           ⇒  Điểm yên ngựa (không phải cực trị)\n• Lagrange: L(x, y, λ) = f(x, y) + λ·g(x, y), giải L_x = L_y = L_λ = 0"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ GT2-2.1 (Ví dụ kinh điển Bài 5, tr.29–30): Tìm cực trị tự do z = x³ + y³ − 3xy",
+          "problem": "Tìm tất cả điểm dừng và phân loại cực trị của z = x³ + y³ − 3xy.",
+          "steps": [
+            "Bước 1 (Điều kiện cần): Giải hệ z_x = 3x² − 3y = 0 và z_y = 3y² − 3x = 0 ⇒ y = x² ⇒ x⁴ − x = 0 ⇒ hai điểm dừng M₁(0, 0) và M₂(1, 1).",
+            "Bước 2 (Đạo hàm cấp 2): z_xx = 6x, z_xy = −3, z_yy = 6y.",
+            "Bước 3 (Phân loại tại M₁(0, 0)): A = 0, B = −3, C = 0 ⇒ D = 0·0 − (−3)² = −9 < 0 ⇒ M₁(0, 0) là điểm yên ngựa.",
+            "Bước 4 (Phân loại tại M₂(1, 1)): A = 6, B = −3, C = 6 ⇒ D = 36 − 9 = 27 > 0 và A = 6 > 0 ⇒ M₂(1, 1) là cực tiểu địa phương với z_min = −1."
+          ],
+          "conclusion": "M₁(0, 0) là điểm yên ngựa; M₂(1, 1) là cực tiểu địa phương (z_min = −1). Quan sát hai chấm xanh trên bản đồ đường mức!",
+          "graphConfig": {
+            "mode": "contour",
+            "presetKey": "contour-cubic",
+            "params": {
+              "a": 1,
+              "b": 1,
+              "n": 14
+            },
+            "altText": "Bản đồ đường mức của z = x³ + y³ − 3xy đánh dấu điểm yên ngựa (0, 0) và cực tiểu (1, 1)."
+          }
+        }
+      ],
+      "graphConfig": {
+        "mode": "contour",
+        "presetKey": "contour-cubic",
+        "params": {
+          "a": 0.6,
+          "b": 0.6,
+          "n": 14
+        },
+        "altText": "Bản đồ đường mức z = x³ + y³ − 3xy kèm vectơ Gradient và 2 điểm dừng (0, 0), (1, 1)."
+      },
+      "estimatedMinutes": 45,
+      "authorId": "usr-gv-2",
+      "status": "published",
+      "createdAt": "2026-11-18T09:00:00+07:00",
+      "updatedAt": "2026-12-07T10:00:00+07:00"
+    },
+    {
+      "id": "les-gt2-03-01",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-03",
+      "title": "Bài 6 – 7. Tích phân bội hai, Đổi thứ tự & Ứng dụng vật lý",
+      "order": 1,
+      "summary": "Bám sát Bài số 6 & 7 giáo trình Giải tích 2 (tr.35–43): tính thể tích bằng tích phân lặp, miền đơn giản dọc/ngang, kỹ thuật đổi thứ tự lấy tích phân, khối lượng, trọng tâm & mô-men quán tính.",
+      "contentBlocks": [
+        "1. Tích phân bội hai ∬_D f(x, y) dx dy biểu diễn thể tích khối trụ cong phía trên miền D khi f(x, y) ≥ 0 (và diện tích miền D khi f ≡ 1).",
+        "2. Đưa về tích phân lặp: miền dọc đơn giản (a ≤ x ≤ b, y₁(x) ≤ y ≤ y₂(x)) lấy tích phân theo y trước; miền ngang đơn giản (c ≤ y ≤ d, x₁(y) ≤ x ≤ x₂(y)) lấy theo x trước.",
+        "3. Đổi thứ tự lấy tích phân giúp giải các tích phân không có nguyên hàm sơ cấp theo thứ tự ban đầu (như sin(x²), e^(y²)).",
+        "4. Ứng dụng bản phẳng mật độ ρ(x, y): khối lượng m = ∬ρ dA; mô-men M_x = ∬yρ dA, M_y = ∬xρ dA; trọng tâm (M_y/m, M_x/m); mô-men quán tính I_x = ∬y²ρ dA, I_y = ∬x²ρ dA."
+      ],
+      "sections": [
+        {
+          "heading": "I. Tích phân lặp & Đổi thứ tự lấy tích phân (Bài số 6, tr.35–40)",
+          "body": "Để tính tích phân bội hai trên miền phẳng D, ta luôn vẽ phác miền D trước rồi chiếu lên trục Ox (quét dọc: mũi tên đi từ đường dưới y₁(x) lên đường trên y₂(x)) hoặc chiếu lên trục Oy (quét ngang: mũi tên đi từ đường trái x₁(y) sang đường phải x₂(y)).",
+          "formula": "Quét dọc (dx dy):   ∬_D f(x,y) dA = ∫[a..b] dx ∫[y₁(x)..y₂(x)] f(x,y) dy\nQuét ngang (dy dx): ∬_D f(x,y) dA = ∫[c..d] dy ∫[x₁(y)..x₂(y)] f(x,y) dx"
+        },
+        {
+          "heading": "II. Ứng dụng cơ học — Khối lượng, Trọng tâm & Mô-men quán tính (Bài số 7, tr.41–43)",
+          "body": "Với bản phẳng mỏng chiếm miền D có hàm khối lượng riêng (mật độ mặt) ρ(x, y):",
+          "formula": "Khối lượng: m = ∬_D ρ(x, y) dA\nMô-men tĩnh: M_x = ∬_D y·ρ dA,   M_y = ∬_D x·ρ dA  ⇒  Trọng tâm G(M_y/m, M_x/m)\nMô-men quán tính: I_x = ∬_D y²·ρ dA,   I_y = ∬_D x²·ρ dA,   I_O = I_x + I_y"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ GT2-3.1 (Trực quan đổi thứ tự quét miền D): Miền giữa y = x² và y = √x",
+          "problem": "Viết cận tích phân bội hai trên miền D giới hạn bởi y = x² và x = y² theo cả hai thứ tự dx dy và dy dx, rồi tính diện tích S(D).",
+          "steps": [
+            "Bước 1 (Tìm giao điểm): Giải x² = √x ⇒ x⁴ = x ⇒ (0, 0) và (1, 1).",
+            "Bước 2 (Quét dọc dx dy — thanh trượt a > 0): 0 ≤ x ≤ 1, y đi từ đường dưới y = x² đến đường trên y = √x.",
+            "Bước 3 (Quét ngang dy dx — kéo thanh trượt a < 0): 0 ≤ y ≤ 1, x đi từ đường trái x = y² đến đường phải x = √y.",
+            "Bước 4 (Tính diện tích): S(D) = ∫[0..1] (√x − x²) dx = [2/3 x^(3/2) − x³/3]₀¹ = 1/3."
+          ],
+          "conclusion": "S(D) = 1/3. Hãy kéo thanh trượt đầu tiên qua 0 để xem mũi tên quét chuyển trực tiếp giữa quét dọc và quét ngang!",
+          "graphConfig": {
+            "mode": "region",
+            "presetKey": "region-parabolas",
+            "params": {
+              "a": 1,
+              "b": 0.5,
+              "n": 10
+            },
+            "altText": "Miền lấy tích phân D giữa y = x² và y = √x với mũi tên quét dọc/ngang."
+          }
+        },
+        {
+          "title": "Ví dụ GT2-3.2 (Đề tự luyện số 3 – Câu 3, tr.59): Tính I = ∫[0..1] dy ∫[y..1] sin(x²) dx",
+          "problem": "Đổi thứ tự lấy tích phân vì sin(x²) không có nguyên hàm sơ cấp theo x.",
+          "steps": [
+            "Miền D cho bởi 0 ≤ y ≤ 1 và y ≤ x ≤ 1 (tam giác nằm dưới đường chéo y = x, phía trên Ox, bên trái x = 1).",
+            "Đổi sang quét dọc (dx dy): 0 ≤ x ≤ 1 và 0 ≤ y ≤ x.",
+            "Tính tích phân mới: I = ∫[0..1] sin(x²) · [∫[0..x] dy] dx = ∫[0..1] x·sin(x²) dx.",
+            "Đặt u = x² (du = 2x dx): I = ½ [−cos(x²)]₀¹ = (1 − cos 1) / 2."
+          ],
+          "conclusion": "Kết quả: I = (1 − cos 1)/2 ≈ 0.2298."
+        }
+      ],
+      "graphConfig": {
+        "mode": "region",
+        "presetKey": "region-parabolas",
+        "params": {
+          "a": 1,
+          "b": 0.5,
+          "n": 10
+        },
+        "altText": "Miền D giới hạn bởi y = x² và y = √x minh họa đổi thứ tự lấy tích phân bội hai."
+      },
+      "estimatedMinutes": 40,
+      "authorId": "usr-gv-2",
+      "status": "published",
+      "createdAt": "2026-11-21T09:00:00+07:00",
+      "updatedAt": "2026-12-07T11:30:00+07:00"
+    },
+    {
+      "id": "les-gt2-04-01",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-04",
+      "title": "Bài 8 – 9. Trường vectơ, Tích phân đường, Trường bảo toàn & Định lý Green",
+      "order": 1,
+      "summary": "Bám sát Bài số 8 & 9 giáo trình Giải tích 2 (tr.44–58): công của trường lực, tích phân đường loại 2, kiểm tra bảo toàn ∂M/∂y = ∂N/∂x, tìm hàm thế vị và áp dụng Định lý Green.",
+      "contentBlocks": [
+        "1. Trường vectơ phẳng F(x, y) = M(x, y)i + N(x, y)j và tích phân đường loại 2 (công của lực dọc cung C): W = ∫_C M dx + N dy.",
+        "2. Trường bảo toàn & Hàm thế vị: F = ∇f (f_x = M, f_y = N) ⇒ tích phân đường không phụ thuộc đường đi: ∫_C F·dr = f(B) − f(A).",
+        "3. Điều kiện cần và đủ trên miền đơn liên: F = (M, N) bảo toàn ⇔ ∂M/∂y = ∂N/∂x.",
+        "4. Định lý Green: với đường cong kín C định hướng dương (ngược chiều kim đồng hồ) bao miền D: ∮_C M dx + N dy = ∬_D (∂N/∂x − ∂M/∂y) dx dy."
+      ],
+      "sections": [
+        {
+          "heading": "I. Trường vectơ & Tích phân đường loại 2 (Bài số 8, tr.44–50)",
+          "body": "Khi lực biến thiên F(x, y) = M(x, y)i + N(x, y)j tác dụng làm chất điểm dịch chuyển dọc đường cong C từ A đến B, công sinh ra là tích phân đường loại 2. Để tính trực tiếp, ta tham số hóa C: x = x(t), y = y(t) với t đi từ t_A đến t_B.",
+          "formula": "W = ∫_C F · dr = ∫_C (M(x, y) dx + N(x, y) dy)\nNếu đổi chiều đường cong C thành −C thì tích phân đổi dấu."
+        },
+        {
+          "heading": "II. Trường bảo toàn & Quy trình tìm hàm thế vị (Bài số 9, tr.51–57)",
+          "body": "Trên miền đơn liên, trường F = (M, N) bảo toàn khi và chỉ khi ∂M/∂y = ∂N/∂x. Khi bảo toàn, ta tìm hàm thế vị f(x, y) theo 3 bước (Ví dụ tr.57): (1) Tích phân f_x = M theo x được f = ... + g(y); (2) Đạo hàm theo y rồi so sánh với N để tìm g'(y); (3) Suy ra g(y) và f(x, y).",
+          "formula": "Điều kiện bảo toàn:  ∂M/∂y = ∂N/∂x   ⇒   ∫_A^B F · dr = f(B) − f(A)"
+        },
+        {
+          "heading": "III. Định lý Green (Bài số 9, tr.54–56)",
+          "body": "Định lý Green kết nối tích phân đường dọc biên kín C (chiều dương = ngược chiều kim đồng hồ, đi trên biên thấy miền D ở bên trái) với tích phân bội hai trên miền D bên trong.",
+          "formula": "∮_C (M dx + N dy) = ∬_D (∂N/∂x − ∂M/∂y) dx dy",
+          "note": "Hệ quả đẹp: nếu F là trường bảo toàn (∂N/∂x − ∂M/∂y = 0) trên miền đơn liên thì tích phân trên mọi đường cong kín C đều bằng 0!"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ví dụ GT2-4.1 (Ví dụ tr.57 giáo trình): Tìm hàm thế vị của F = (y² + 1)i + 2xy j",
+          "problem": "Chứng minh F(x, y) = (y² + 1)i + 2xy j là trường bảo toàn trên ℝ² và tìm hàm thế vị f(x, y).",
+          "steps": [
+            "Bước 1 (Kiểm tra điều kiện bảo toàn): M = y² + 1 ⇒ ∂M/∂y = 2y; N = 2xy ⇒ ∂N/∂x = 2y. Hai đạo hàm bằng nhau trên ℝ² nên F bảo toàn.",
+            "Bước 2 (Tích phân theo x): f(x, y) = ∫(y² + 1)dx = xy² + x + g(y).",
+            "Bước 3 (So sánh đạo hàm theo y): ∂f/∂y = 2xy + g'(y) = N = 2xy ⇒ g'(y) = 0 ⇒ g(y) = C."
+          ],
+          "conclusion": "Hàm thế vị cần tìm là f(x, y) = xy² + x + C."
+        },
+        {
+          "title": "Ví dụ GT2-4.2 (Đề tự luyện số 3 – Câu 4, tr.59 + Đồ thị): Áp dụng Định lý Green",
+          "problem": "Tính I = ∮_C (x + 1)dy − (y + 1)dx với C là biên kín dương giới hạn bởi y = x² và x = y².",
+          "steps": [
+            "Bước 1 (Xác định M, N): Viết lại dạng M dx + N dy ⇒ M = −(y + 1), N = x + 1.",
+            "Bước 2 (Tính độ xoáy): ∂N/∂x = 1, ∂M/∂y = −1 ⇒ ∂N/∂x − ∂M/∂y = 1 − (−1) = 2.",
+            "Bước 3 (Dùng Định lý Green): I = ∬_D 2 dx dy = 2 · S(D) = 2 · (1/3) = 2/3."
+          ],
+          "conclusion": "Kết quả: I = 2/3. Quan sát trường mũi tên xoay bao quanh miền D màu xanh trên đồ thị!",
+          "graphConfig": {
+            "mode": "vector",
+            "presetKey": "vector-green",
+            "params": {
+              "a": 1,
+              "b": 0.5,
+              "n": 14
+            },
+            "altText": "Trường vectơ F = (−(y+1), x+1) cùng miền đóng D giữa y = x² và y = √x minh họa Định lý Green."
+          }
+        }
+      ],
+      "graphConfig": {
+        "mode": "vector",
+        "presetKey": "vector-vortex",
+        "params": {
+          "a": 1,
+          "b": 1,
+          "n": 14
+        },
+        "altText": "Trường vectơ xoáy F(x, y) = (−y, x) minh họa độ xoáy khác 0 trong Định lý Green."
+      },
+      "estimatedMinutes": 40,
+      "authorId": "usr-gv-2",
+      "status": "published",
+      "createdAt": "2026-11-25T09:00:00+07:00",
+      "updatedAt": "2026-12-07T14:00:00+07:00"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-gt1-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "lessonId": "les-gt1-02-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Đạo hàm và tiếp tuyến",
+      "prompt": "Cho hàm số f(x) = x². Hệ số góc của tiếp tuyến với đồ thị tại điểm x = 1 bằng bao nhiêu?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "steps": [
+        {
+          "title": "Bước 1: Tính đạo hàm f'(x)",
+          "detail": "Với f(x) = x², áp dụng công thức (xⁿ)' = n·xⁿ⁻¹ ta được f'(x) = 2x."
+        },
+        {
+          "title": "Bước 2: Thay x = 1",
+          "detail": "Hệ số góc tiếp tuyến tại x = 1 là m = f'(1) = 2·1 = 2."
+        }
+      ],
+      "points": 2.5,
+      "status": "active",
+      "createdAt": "2026-10-12T09:00:00+07:00",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "q-gt1-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "lessonId": "les-gt1-02-01",
+      "type": "mcq",
+      "difficulty": "medium",
+      "topic": "Phương trình tiếp tuyến",
+      "prompt": "Phương trình tiếp tuyến của đồ thị y = x³ - 3x + 1 tại điểm có hoành độ x₀ = 2 là gì?",
+      "options": [
+        "y = 9x - 15",
+        "y = 9x + 15",
+        "y = 6x - 9",
+        "y = 3x - 3"
+      ],
+      "correctAnswer": "y = 9x - 15",
+      "steps": [
+        {
+          "title": "Bước 1: Tính tung độ tiếp điểm",
+          "detail": "y₀ = f(2) = 2³ - 3·2 + 1 = 3."
+        },
+        {
+          "title": "Bước 2: Tính hệ số góc",
+          "detail": "f'(x) = 3x² - 3 ⇒ f'(2) = 3·4 - 3 = 9."
+        },
+        {
+          "title": "Bước 3: Viết phương trình tiếp tuyến",
+          "detail": "y = 9(x - 2) + 3 = 9x - 15."
+        }
+      ],
+      "points": 2.5,
+      "status": "active",
+      "createdAt": "2026-10-12T09:10:00+07:00",
+      "updatedAt": "2026-12-01T09:05:00+07:00"
+    },
+    {
+      "id": "q-gt1-03",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "lessonId": "les-gt1-02-01",
+      "type": "essay",
+      "difficulty": "medium",
+      "topic": "Đạo hàm và tiếp tuyến",
+      "prompt": "Trình bày cách tìm tiếp tuyến của đồ thị y = x² + 2x tại điểm x₀ = 1 và giải thích ý nghĩa hình học của giới hạn cát tuyến khi Δx → 0.",
+      "options": [],
+      "correctAnswer": "y = 4x - 1; hệ số góc f'(1) = 4 là giới hạn của hệ số góc cát tuyến [f(1+Δx)-f(1)]/Δx khi Δx → 0.",
+      "steps": [
+        {
+          "title": "Bước 1: Tính f(1) và f'(1)",
+          "detail": "f(1) = 3, f'(x) = 2x + 2 ⇒ f'(1) = 4."
+        },
+        {
+          "title": "Bước 2: Lập phương trình",
+          "detail": "y = 4(x - 1) + 3 = 4x - 1."
+        },
+        {
+          "title": "Bước 3: Ý nghĩa hình học",
+          "detail": "Khi Δx → 0, điểm Q(1 + Δx, f(1 + Δx)) trượt về P(1, 3) nên cát tuyến PQ tiến dần tới tiếp tuyến."
+        }
+      ],
+      "points": 5,
+      "status": "active",
+      "createdAt": "2026-10-12T09:20:00+07:00",
+      "updatedAt": "2026-12-01T09:10:00+07:00"
+    },
+    {
+      "id": "q-gt1-04",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-01",
+      "lessonId": "les-gt1-01-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Giới hạn & VCB",
+      "prompt": "Giá trị của giới hạn lim (x→0) (1 - cos 2x) / (x · sin x) bằng bao nhiêu?",
+      "options": [
+        "1",
+        "2",
+        "1/2",
+        "0"
+      ],
+      "correctAnswer": "2",
+      "steps": [
+        {
+          "title": "Bước 1: Nhận dạng vô định",
+          "detail": "Thay x = 0 thu được dạng 0/0."
+        },
+        {
+          "title": "Bước 2: Dùng VCB tương đương",
+          "detail": "Khi x → 0: 1 - cos 2x ~ (2x)²/2 = 2x² và sin x ~ x."
+        },
+        {
+          "title": "Bước 3: Rút gọn",
+          "detail": "lim (x→0) (2x²)/(x·x) = 2."
+        }
+      ],
+      "points": 2.5,
+      "status": "active",
+      "createdAt": "2026-10-05T10:00:00+07:00",
+      "updatedAt": "2026-12-01T09:15:00+07:00"
+    },
+    {
+      "id": "q-gt1-05",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-03",
+      "lessonId": "les-gt1-03-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Tích phân xác định",
+      "prompt": "Giá trị chính xác của tích phân xác định ∫[0..1] x² dx bằng bao nhiêu?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1"
+      ],
+      "correctAnswer": "1/3",
+      "steps": [
+        {
+          "title": "Bước 1: Tìm nguyên hàm",
+          "detail": "F(x) = x³/3 là một nguyên hàm của f(x) = x²."
+        },
+        {
+          "title": "Bước 2: Áp dụng Newton-Leibniz",
+          "detail": "F(1) - F(0) = 1³/3 - 0 = 1/3."
+        }
+      ],
+      "points": 2.5,
+      "status": "active",
+      "createdAt": "2026-11-02T09:00:00+07:00",
+      "updatedAt": "2026-12-01T09:20:00+07:00"
+    },
+    {
+      "id": "q-gt2-01",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-01",
+      "lessonId": "les-gt2-01-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Mặt bậc hai trong R3",
+      "prompt": "Phương trình z = x² - y² trong không gian Oxyz biểu diễn mặt cong nào?",
+      "options": [
+        "Paraboloid elliptic",
+        "Paraboloid hyperbolic (Mặt yên ngựa)",
+        "Ellipsoid",
+        "Mặt nón elliptic"
+      ],
+      "correctAnswer": "Paraboloid hyperbolic (Mặt yên ngựa)",
+      "steps": [
+        {
+          "title": "Bước 1: Xét các lát cắt",
+          "detail": "Cắt bởi y = 0 được z = x² (parabol mở lên); cắt bởi x = 0 được z = -y² (parabol mở xuống)."
+        },
+        {
+          "title": "Bước 2: Kết luận",
+          "detail": "Đây là paraboloid hyperbolic (mặt yên ngựa) có tâm yên ngựa tại O(0,0,0)."
+        }
+      ],
+      "points": 2.5,
+      "status": "active",
+      "createdAt": "2026-11-15T10:00:00+07:00",
+      "updatedAt": "2026-12-02T10:00:00+07:00"
+    },
+    {
+      "id": "q-gt2-02",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-02",
+      "lessonId": "les-gt2-02-01",
+      "type": "mcq",
+      "difficulty": "medium",
+      "topic": "Cực trị hàm hai biến",
+      "prompt": "Với hàm z = x³ + y³ - 3xy, điểm dừng M₁(0, 0) thuộc loại nào theo tiêu chuẩn Hessian?",
+      "options": [
+        "Cực đại địa phương",
+        "Cực tiểu địa phương",
+        "Điểm yên ngựa",
+        "Chưa kết luận được"
+      ],
+      "correctAnswer": "Điểm yên ngựa",
+      "steps": [
+        {
+          "title": "Bước 1: Tính đạo hàm cấp 2",
+          "detail": "z_xx = 6x, z_xy = -3, z_yy = 6y."
+        },
+        {
+          "title": "Bước 2: Tính D = AC - B² tại (0, 0)",
+          "detail": "A = 0, B = -3, C = 0 ⇒ D = 0·0 - (-3)² = -9 < 0."
+        },
+        {
+          "title": "Bước 3: Kết luận",
+          "detail": "Vì D < 0 nên M₁(0, 0) là điểm yên ngựa."
+        }
+      ],
+      "points": 2.5,
+      "status": "active",
+      "createdAt": "2026-11-20T10:00:00+07:00",
+      "updatedAt": "2026-12-02T10:15:00+07:00"
+    },
+    {
+      "id": "q-gt2-03",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-04",
+      "lessonId": "les-gt2-04-01",
+      "type": "essay",
+      "difficulty": "hard",
+      "topic": "Định lý Green",
+      "prompt": "Sử dụng Định lý Green tính tích phân đường ∮_C (x + 1)dy - (y + 1)dx với C là đường cong kín định hướng dương giới hạn bởi y = x² và x = y².",
+      "options": [],
+      "correctAnswer": "I = ∬_D (1 - (-1)) dx dy = 2 · S(D) = 2 · (1/3) = 2/3.",
+      "steps": [
+        {
+          "title": "Bước 1: Xác định M, N",
+          "detail": "M = -(y + 1), N = x + 1 ⇒ ∂N/∂x = 1, ∂M/∂y = -1."
+        },
+        {
+          "title": "Bước 2: Áp dụng Định lý Green",
+          "detail": "I = ∬_D (1 - (-1)) dx dy = 2 ∬_D dx dy."
+        },
+        {
+          "title": "Bước 3: Tính diện tích miền D",
+          "detail": "Giao điểm (0,0) và (1,1): S(D) = ∫[0..1] (√x - x²) dx = 2/3 - 1/3 = 1/3 ⇒ I = 2/3."
+        }
+      ],
+      "points": 5,
+      "status": "active",
+      "createdAt": "2026-11-26T10:00:00+07:00",
+      "updatedAt": "2026-12-02T10:30:00+07:00"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg-gt1-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "lessonId": "les-gt1-02-01",
+      "title": "Bài tập Đạo hàm và Tiếp tuyến",
+      "description": "Bài tập thực hành trọng tâm Chương 2 (gồm 2 câu trắc nghiệm và 1 câu tự luận cần giảng viên chấm).",
+      "difficulty": "medium",
+      "questionIds": [
+        "q-gt1-01",
+        "q-gt1-02",
+        "q-gt1-03"
+      ],
+      "dueAt": "2026-12-20T23:59:00+07:00",
+      "maxAttempts": 1,
+      "authorId": "usr-gv-1",
+      "status": "open",
+      "createdAt": "2026-12-01T10:00:00+07:00",
+      "updatedAt": "2026-12-03T10:00:00+07:00"
+    },
+    {
+      "id": "asg-gt1-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-01",
+      "lessonId": "les-gt1-01-01",
+      "title": "Bài tập Giới hạn & Tích phân cơ bản",
+      "description": "Luyện tập nhanh 100% trắc nghiệm (chấm điểm tự động ngay sau khi nộp).",
+      "difficulty": "easy",
+      "questionIds": [
+        "q-gt1-04",
+        "q-gt1-05"
+      ],
+      "dueAt": "2026-12-18T23:59:00+07:00",
+      "maxAttempts": 2,
+      "authorId": "usr-gv-1",
+      "status": "open",
+      "createdAt": "2026-12-02T09:00:00+07:00",
+      "updatedAt": "2026-12-02T09:00:00+07:00"
+    },
+    {
+      "id": "asg-gt2-01",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-04",
+      "lessonId": "les-gt2-04-01",
+      "title": "Bài tập Cực trị & Định lý Green",
+      "description": "Tổng hợp mặt bậc hai, tiêu chuẩn Hessian và ứng dụng Định lý Green tính tích phân đường.",
+      "difficulty": "hard",
+      "questionIds": [
+        "q-gt2-01",
+        "q-gt2-02",
+        "q-gt2-03"
+      ],
+      "dueAt": "2026-12-22T23:59:00+07:00",
+      "maxAttempts": 1,
+      "authorId": "usr-gv-2",
+      "status": "open",
+      "createdAt": "2026-12-03T14:00:00+07:00",
+      "updatedAt": "2026-12-03T14:00:00+07:00"
+    }
+  ],
+  "exams": [
+    {
+      "id": "exm-gt1-01",
+      "courseId": "crs-gt1",
+      "title": "Kiểm tra giữa kỳ Giải tích 1 (45 phút)",
+      "description": "Đề kiểm tra tổng hợp Giới hạn, Đạo hàm - Tiếp tuyến và Tích phân xác định. Tự động nộp khi hết giờ.",
+      "questionIds": [
+        "q-gt1-04",
+        "q-gt1-01",
+        "q-gt1-02",
+        "q-gt1-05"
+      ],
+      "durationMinutes": 45,
+      "totalPoints": 10,
+      "startAt": "2026-12-01T08:00:00+07:00",
+      "endAt": "2026-12-30T22:00:00+07:00",
+      "maxAttempts": 1,
+      "authorId": "usr-gv-1",
+      "status": "open",
+      "createdAt": "2026-11-28T09:00:00+07:00",
+      "updatedAt": "2026-12-01T08:00:00+07:00"
+    },
+    {
+      "id": "exm-gt2-01",
+      "courseId": "crs-gt2",
+      "title": "Kiểm tra giữa kỳ Giải tích 2 (50 phút)",
+      "description": "Đề kiểm tra theo cấu trúc ĐH Thủy Lợi: Mặt cong R3, Cực trị hàm hai biến và Định lý Green.",
+      "questionIds": [
+        "q-gt2-01",
+        "q-gt2-02",
+        "q-gt2-03"
+      ],
+      "durationMinutes": 50,
+      "totalPoints": 10,
+      "startAt": "2026-12-05T08:00:00+07:00",
+      "endAt": "2026-12-30T22:00:00+07:00",
+      "maxAttempts": 1,
+      "authorId": "usr-gv-2",
+      "status": "open",
+      "createdAt": "2026-12-01T10:00:00+07:00",
+      "updatedAt": "2026-12-05T08:00:00+07:00"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-01",
+      "studentId": "std-1",
+      "targetType": "assignment",
+      "assignmentId": "asg-gt1-01",
+      "examId": null,
+      "attemptNumber": 1,
+      "answers": {
+        "q-gt1-01": "2",
+        "q-gt1-02": "y = 9x - 15",
+        "q-gt1-03": "Ta có f(1) = 3, f'(x) = 2x + 2 nên f'(1) = 4. Phương trình tiếp tuyến là y = 4(x - 1) + 3 = 4x - 1. Khi Δx → 0 cát tuyến PQ hội tụ về tiếp tuyến tại P(1, 3)."
+      },
+      "startedAt": "2026-12-04T19:00:00+07:00",
+      "expiresAt": null,
+      "submittedAt": "2026-12-04T19:22:00+07:00",
+      "autoScore": 5,
+      "manualScore": 4.5,
+      "score": 9.5,
+      "maxScore": 10,
+      "feedback": "Làm trắc nghiệm chính xác, phần tự luận trình bày rõ ý nghĩa hình học của cát tuyến và tiếp tuyến.",
+      "gradedBy": "usr-gv-1",
+      "gradedAt": "2026-12-05T08:30:00+07:00",
+      "status": "graded",
+      "createdAt": "2026-12-04T19:00:00+07:00",
+      "updatedAt": "2026-12-05T08:30:00+07:00"
+    },
+    {
+      "id": "sub-02",
+      "studentId": "std-2",
+      "targetType": "assignment",
+      "assignmentId": "asg-gt1-01",
+      "examId": null,
+      "attemptNumber": 1,
+      "answers": {
+        "q-gt1-01": "2",
+        "q-gt1-02": "y = 6x - 9",
+        "q-gt1-03": "f'(x) = 2x + 2 nên hệ số góc tại x = 1 là 4, phương trình tiếp tuyến y = 4x - 1."
+      },
+      "startedAt": "2026-12-06T09:10:00+07:00",
+      "expiresAt": null,
+      "submittedAt": "2026-12-06T09:35:00+07:00",
+      "autoScore": 2.5,
+      "manualScore": null,
+      "score": null,
+      "maxScore": 10,
+      "feedback": "",
+      "gradedBy": null,
+      "gradedAt": null,
+      "status": "submitted",
+      "createdAt": "2026-12-06T09:10:00+07:00",
+      "updatedAt": "2026-12-06T09:35:00+07:00"
+    },
+    {
+      "id": "sub-03",
+      "studentId": "std-1",
+      "targetType": "exam",
+      "assignmentId": null,
+      "examId": "exm-gt1-01",
+      "attemptNumber": 1,
+      "answers": {
+        "q-gt1-04": "2",
+        "q-gt1-01": "2",
+        "q-gt1-02": "y = 9x - 15",
+        "q-gt1-05": "1/3"
+      },
+      "startedAt": "2026-12-05T14:00:00+07:00",
+      "expiresAt": "2026-12-05T14:45:00+07:00",
+      "submittedAt": "2026-12-05T14:28:00+07:00",
+      "autoScore": 10,
+      "manualScore": 0,
+      "score": 10,
+      "maxScore": 10,
+      "feedback": "Hoàn thành xuất sắc toàn bộ câu hỏi trắc nghiệm giữa kỳ.",
+      "gradedBy": null,
+      "gradedAt": "2026-12-05T14:28:00+07:00",
+      "status": "graded",
+      "createdAt": "2026-12-05T14:00:00+07:00",
+      "updatedAt": "2026-12-05T14:28:00+07:00"
+    },
+    {
+      "id": "sub-04",
+      "studentId": "std-2",
+      "targetType": "assignment",
+      "assignmentId": "asg-gt2-01",
+      "examId": null,
+      "attemptNumber": 1,
+      "answers": {
+        "q-gt2-01": "Paraboloid hyperbolic (Mặt yên ngựa)",
+        "q-gt2-02": "Điểm yên ngựa",
+        "q-gt2-03": "Áp dụng Định lý Green với M = -(y+1), N = x+1, ta có N_x - M_y = 2 nên I = 2 * S(D) = 2/3."
+      },
+      "startedAt": "2026-12-06T15:00:00+07:00",
+      "expiresAt": null,
+      "submittedAt": "2026-12-06T15:40:00+07:00",
+      "autoScore": 5,
+      "manualScore": null,
+      "score": null,
+      "maxScore": 10,
+      "feedback": "",
+      "gradedBy": null,
+      "gradedAt": null,
+      "status": "submitted",
+      "createdAt": "2026-12-06T15:00:00+07:00",
+      "updatedAt": "2026-12-06T15:40:00+07:00"
+    },
+    {
+      "id": "sub-05",
+      "studentId": "std-1",
+      "targetType": "assignment",
+      "assignmentId": "asg-gt1-02",
+      "examId": null,
+      "attemptNumber": 1,
+      "answers": {
+        "q-gt1-04": "2"
+      },
+      "startedAt": "2026-12-07T08:00:00+07:00",
+      "expiresAt": null,
+      "submittedAt": null,
+      "autoScore": null,
+      "manualScore": null,
+      "score": null,
+      "maxScore": 10,
+      "feedback": "",
+      "gradedBy": null,
+      "gradedAt": null,
+      "status": "draft",
+      "createdAt": "2026-12-07T08:00:00+07:00",
+      "updatedAt": "2026-12-07T08:05:00+07:00"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr-01",
+      "studentId": "std-1",
+      "courseId": "crs-gt1",
+      "status": "active",
+      "enrolledAt": "2026-09-06T08:00:00+07:00",
+      "createdAt": "2026-09-06T08:00:00+07:00",
+      "updatedAt": "2026-09-06T08:00:00+07:00"
+    },
+    {
+      "id": "enr-02",
+      "studentId": "std-1",
+      "courseId": "crs-gt2",
+      "status": "active",
+      "enrolledAt": "2026-11-10T08:00:00+07:00",
+      "createdAt": "2026-11-10T08:00:00+07:00",
+      "updatedAt": "2026-11-10T08:00:00+07:00"
+    },
+    {
+      "id": "enr-03",
+      "studentId": "std-2",
+      "courseId": "crs-gt1",
+      "status": "active",
+      "enrolledAt": "2026-09-06T08:30:00+07:00",
+      "createdAt": "2026-09-06T08:30:00+07:00",
+      "updatedAt": "2026-09-06T08:30:00+07:00"
+    },
+    {
+      "id": "enr-04",
+      "studentId": "std-2",
+      "courseId": "crs-gt2",
+      "status": "active",
+      "enrolledAt": "2026-11-11T09:00:00+07:00",
+      "createdAt": "2026-11-11T09:00:00+07:00",
+      "updatedAt": "2026-11-11T09:00:00+07:00"
+    }
+  ],
+  "lessonProgress": [
+    {
+      "id": "prg-01",
+      "studentId": "std-1",
+      "courseId": "crs-gt1",
+      "lessonId": "les-gt1-01-01",
+      "completed": true,
+      "completedAt": "2026-10-08T20:00:00+07:00",
+      "lastViewedAt": "2026-10-08T20:00:00+07:00",
+      "createdAt": "2026-10-08T19:30:00+07:00",
+      "updatedAt": "2026-10-08T20:00:00+07:00"
+    },
+    {
+      "id": "prg-02",
+      "studentId": "std-1",
+      "courseId": "crs-gt1",
+      "lessonId": "les-gt1-02-01",
+      "completed": true,
+      "completedAt": "2026-12-04T18:45:00+07:00",
+      "lastViewedAt": "2026-12-04T18:45:00+07:00",
+      "createdAt": "2026-12-04T18:10:00+07:00",
+      "updatedAt": "2026-12-04T18:45:00+07:00"
+    },
+    {
+      "id": "prg-03",
+      "studentId": "std-1",
+      "courseId": "crs-gt1",
+      "lessonId": "les-gt1-03-01",
+      "completed": false,
+      "completedAt": null,
+      "lastViewedAt": "2026-12-06T21:00:00+07:00",
+      "createdAt": "2026-12-06T20:40:00+07:00",
+      "updatedAt": "2026-12-06T21:00:00+07:00"
+    },
+    {
+      "id": "prg-04",
+      "studentId": "std-2",
+      "courseId": "crs-gt1",
+      "lessonId": "les-gt1-02-01",
+      "completed": true,
+      "completedAt": "2026-12-06T09:00:00+07:00",
+      "lastViewedAt": "2026-12-06T09:00:00+07:00",
+      "createdAt": "2026-12-06T08:30:00+07:00",
+      "updatedAt": "2026-12-06T09:00:00+07:00"
+    },
+    {
+      "id": "prg-05",
+      "studentId": "std-2",
+      "courseId": "crs-gt2",
+      "lessonId": "les-gt2-04-01",
+      "completed": true,
+      "completedAt": "2026-12-06T14:50:00+07:00",
+      "lastViewedAt": "2026-12-06T14:50:00+07:00",
+      "createdAt": "2026-12-06T14:10:00+07:00",
+      "updatedAt": "2026-12-06T14:50:00+07:00"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-01",
+      "topic": "Vô cùng bé tương đương",
+      "front": "Khi x → 0, biểu thức 1 - cos(x) tương đương với VCB nào?",
+      "back": "1 - cos(x) ~ x² / 2",
+      "example": "lim (x→0) (1 - cos x) / x² = 1/2",
+      "quizPrompt": "Khi x → 0, (1 - cos 2x) tương đương với?",
+      "quizOptions": [
+        "2x²",
+        "x²/2",
+        "4x²",
+        "2x"
+      ],
+      "quizAnswer": "2x²",
+      "status": "active",
+      "createdAt": "2026-10-02T09:00:00+07:00",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "fc-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "topic": "Tiếp tuyến đường cong",
+      "front": "Phương trình tiếp tuyến của đồ thị y = f(x) tại điểm P(a, f(a))?",
+      "back": "y = f'(a)(x - a) + f(a)",
+      "example": "Với f(x) = x² tại a = 1: y = 2(x - 1) + 1 = 2x - 1",
+      "quizPrompt": "Tiếp tuyến của y = x² tại x = 2 là?",
+      "quizOptions": [
+        "y = 4x - 4",
+        "y = 4x + 4",
+        "y = 2x - 2",
+        "y = 4x - 2"
+      ],
+      "quizAnswer": "y = 4x - 4",
+      "status": "active",
+      "createdAt": "2026-10-12T09:00:00+07:00",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "fc-03",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-03",
+      "topic": "Công thức Newton-Leibniz",
+      "front": "Liên hệ giữa tích phân xác định trên [a, b] và nguyên hàm F(x)?",
+      "back": "∫[a..b] f(x) dx = F(b) - F(a)",
+      "example": "∫[0..1] x² dx = [x³/3]₀¹ = 1/3",
+      "quizPrompt": "Giá trị của ∫[0..2] 3x² dx là?",
+      "quizOptions": [
+        "8",
+        "4",
+        "6",
+        "12"
+      ],
+      "quizAnswer": "8",
+      "status": "active",
+      "createdAt": "2026-11-02T09:00:00+07:00",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "fc-04",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-04",
+      "topic": "Chuỗi Maclaurin",
+      "front": "Khai triển chuỗi Maclaurin của hàm mũ e^x?",
+      "back": "e^x = Σ (n=0..∞) xⁿ / n! = 1 + x + x²/2! + x³/3! + ...",
+      "example": "Xấp xỉ bậc 2 quanh 0: e^0.1 ≈ 1 + 0.1 + 0.005 = 1.105",
+      "quizPrompt": "Hệ số của x³ trong khai triển Maclaurin của e^x là?",
+      "quizOptions": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "1/24"
+      ],
+      "quizAnswer": "1/6",
+      "status": "active",
+      "createdAt": "2026-11-10T09:00:00+07:00",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "fc-05",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-01",
+      "topic": "Mặt phẳng tiếp xúc",
+      "front": "Phương trình mặt phẳng tiếp xúc với mặt cong z = f(x, y) tại (x₀, y₀, z₀)?",
+      "back": "z - z₀ = f_x(x₀, y₀)(x - x₀) + f_y(x₀, y₀)(y - y₀)",
+      "example": "Với z = x² + y² tại (1, 1, 2): z - 2 = 2(x - 1) + 2(y - 1)",
+      "quizPrompt": "Vectơ pháp tuyến của mặt cong F(x, y, z) = 0 tại P₀ là?",
+      "quizOptions": [
+        "(F_x, F_y, F_z)",
+        "(F_x, F_y, -1)",
+        "(x₀, y₀, z₀)",
+        "(1, 1, 1)"
+      ],
+      "quizAnswer": "(F_x, F_y, F_z)",
+      "status": "active",
+      "createdAt": "2026-11-15T09:00:00+07:00",
+      "updatedAt": "2026-12-02T09:00:00+07:00"
+    },
+    {
+      "id": "fc-06",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-02",
+      "topic": "Tiêu chuẩn cực trị Hessian",
+      "front": "Với D = AC - B² tại điểm dừng M₀, khi nào M₀ là điểm yên ngựa?",
+      "back": "Khi D = f_xx·f_yy - (f_xy)² < 0",
+      "example": "Hàm z = x² - y² có A = 2, B = 0, C = -2 ⇒ D = -4 < 0 tại (0, 0).",
+      "quizPrompt": "Điều kiện đủ để điểm dừng M₀ là cực tiểu địa phương?",
+      "quizOptions": [
+        "D > 0 và A > 0",
+        "D > 0 và A < 0",
+        "D < 0 và A > 0",
+        "D = 0"
+      ],
+      "quizAnswer": "D > 0 và A > 0",
+      "status": "active",
+      "createdAt": "2026-11-20T09:00:00+07:00",
+      "updatedAt": "2026-12-02T09:00:00+07:00"
+    },
+    {
+      "id": "fc-07",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-04",
+      "topic": "Trường bảo toàn",
+      "front": "Điều kiện cần và đủ để trường F = (M, N) bảo toàn trên miền đơn liên?",
+      "back": "∂M/∂y = ∂N/∂x",
+      "example": "F = (y² + 1, 2xy) có M_y = 2y = N_x ⇒ bảo toàn, thế vị f(x, y) = xy² + x + C.",
+      "quizPrompt": "Trường F = (-y, x) có bảo toàn không?",
+      "quizOptions": [
+        "Không (M_y = -1 ≠ N_x = 1)",
+        "Có (M_y = N_x = 1)",
+        "Có (M_y = N_x = 0)",
+        "Không xác định"
+      ],
+      "quizAnswer": "Không (M_y = -1 ≠ N_x = 1)",
+      "status": "active",
+      "createdAt": "2026-11-25T09:00:00+07:00",
+      "updatedAt": "2026-12-02T09:00:00+07:00"
+    },
+    {
+      "id": "fc-08",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-04",
+      "topic": "Định lý Green",
+      "front": "Công thức Định lý Green cho đường cong kín C định hướng dương?",
+      "back": "∮_C (M dx + N dy) = ∬_D (∂N/∂x - ∂M/∂y) dx dy",
+      "example": "Khi M = -y/2, N = x/2 thì ∮_C (M dx + N dy) = ∬_D 1 dx dy = S(D).",
+      "quizPrompt": "Chiều dương của biên kín C trong Định lý Green là chiều nào?",
+      "quizOptions": [
+        "Ngược chiều kim đồng hồ",
+        "Cùng chiều kim đồng hồ",
+        "Từ trái sang phải",
+        "Tùy chọn"
+      ],
+      "quizAnswer": "Ngược chiều kim đồng hồ",
+      "status": "active",
+      "createdAt": "2026-11-26T09:00:00+07:00",
+      "updatedAt": "2026-12-02T09:00:00+07:00"
+    }
+  ],
+  "graphGallery": [
+    {
+      "id": "gal-01",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "title": "Tiếp tuyến & Cát tuyến của f(x) = x²",
+      "category": "Đạo hàm",
+      "description": "Kéo thanh trượt a và Δx để quan sát cát tuyến PQ tiến dần tới tiếp tuyến y = 2x - 1 tại (1, 1).",
+      "graphType": "tangent",
+      "presetConfig": {
+        "presetKey": "x2",
+        "a": 1,
+        "dx": 0.5
+      },
+      "altText": "Đồ thị parabol y = x² với tiếp tuyến y = 2x - 1 tại điểm (1, 1).",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2026-10-12T10:00:00+07:00",
+      "updatedAt": "2026-12-01T10:00:00+07:00"
+    },
+    {
+      "id": "gal-02",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-03",
+      "title": "Tổng Riemann xấp xỉ ∫[0..1] x² dx",
+      "category": "Tích phân",
+      "description": "Tăng số hình chữ nhật n để thấy tổng diện tích hội tụ về 1/3 ≈ 0.3333.",
+      "graphType": "integral",
+      "presetConfig": {
+        "presetKey": "x2",
+        "a": 0,
+        "b": 1,
+        "n": 10
+      },
+      "altText": "Các hình chữ nhật Riemann nằm dưới parabol y = x² trên đoạn [0, 1].",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2026-11-02T10:00:00+07:00",
+      "updatedAt": "2026-12-01T10:00:00+07:00"
+    },
+    {
+      "id": "gal-03",
+      "courseId": "crs-gt1",
+      "chapterId": "ch-gt1-02",
+      "title": "Đường hoa hồng cực r = a·sin(2θ)",
+      "category": "Tọa độ cực",
+      "description": "Khảo sát đường cong trong tọa độ cực (Ví dụ 2.42 giáo trình Giải tích 1).",
+      "graphType": "polar",
+      "presetConfig": {
+        "presetKey": "polar-rose",
+        "a": 2,
+        "k": 2
+      },
+      "altText": "Đường hoa hồng bốn cánh đối xứng trong hệ tọa độ cực.",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2026-11-05T10:00:00+07:00",
+      "updatedAt": "2026-12-01T10:00:00+07:00"
+    },
+    {
+      "id": "gal-04",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-01",
+      "title": "Bản đồ đường mức Mặt yên ngựa z = x² - y²",
+      "category": "Hàm nhiều biến",
+      "description": "Quan sát các đường hyperbol đồng mức và lát cắt 2D quanh điểm yên ngựa (0, 0).",
+      "graphType": "contour",
+      "presetConfig": {
+        "presetKey": "contour-saddle",
+        "sliceY": 0.5
+      },
+      "altText": "Bản đồ đường mức dạng hyperbol của mặt yên ngựa z = x² - y².",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2026-11-16T10:00:00+07:00",
+      "updatedAt": "2026-12-02T10:00:00+07:00"
+    },
+    {
+      "id": "gal-05",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-03",
+      "title": "Đổi thứ tự lấy tích phân miền D (y = x², y = √x)",
+      "category": "Tích phân bội hai",
+      "description": "Chuyển đổi giữa quét dọc dx dy và quét ngang dy dx trên miền D giới hạn bởi hai parabol.",
+      "graphType": "region",
+      "presetConfig": {
+        "presetKey": "region-parabolas",
+        "order": "dxdy"
+      },
+      "altText": "Miền lấy tích phân D nằm giữa y = x² và y = √x trên [0, 1].",
+      "featured": false,
+      "status": "published",
+      "createdAt": "2026-11-22T10:00:00+07:00",
+      "updatedAt": "2026-12-02T10:00:00+07:00"
+    },
+    {
+      "id": "gal-06",
+      "courseId": "crs-gt2",
+      "chapterId": "ch-gt2-04",
+      "title": "Trường vectơ xoáy F(x, y) = (-y, x)",
+      "category": "Trường vectơ",
+      "description": "Minh họa trường không bảo toàn có độ xoáy ∂N/∂x - ∂M/∂y = 2 trên mặt phẳng Oxy.",
+      "graphType": "vector",
+      "presetConfig": {
+        "presetKey": "vector-vortex",
+        "scale": 1
+      },
+      "altText": "Lưới mũi tên vectơ xoay ngược chiều kim đồng hồ quanh gốc tọa độ.",
+      "featured": false,
+      "status": "published",
+      "createdAt": "2026-11-27T10:00:00+07:00",
+      "updatedAt": "2026-12-02T10:00:00+07:00"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-01",
+      "recipientUserId": "usr-sv-1",
+      "title": "Bài tập Đạo hàm và Tiếp tuyến đã được chấm",
+      "message": "TS. Nguyễn Đức Hậu đã chấm bài nộp của bạn với điểm 9.5/10 kèm nhận xét chi tiết.",
+      "type": "grade",
+      "link": "pages/my-progress.html",
+      "read": false,
+      "createdAt": "2026-12-05T08:31:00+07:00",
+      "updatedAt": "2026-12-05T08:31:00+07:00"
+    },
+    {
+      "id": "ntf-02",
+      "recipientUserId": "usr-gv-1",
+      "title": "Có bài nộp tự luận mới chờ chấm",
+      "message": "Sinh viên Lê Thị Bình (66CK1) vừa nộp Bài tập Đạo hàm và Tiếp tuyến.",
+      "type": "submission",
+      "link": "pages/grading.html",
+      "read": false,
+      "createdAt": "2026-12-06T09:36:00+07:00",
+      "updatedAt": "2026-12-06T09:36:00+07:00"
+    },
+    {
+      "id": "ntf-03",
+      "recipientUserId": "usr-gv-2",
+      "title": "Có bài nộp Giải tích 2 chờ chấm",
+      "message": "Sinh viên Lê Thị Bình vừa nộp Bài tập Cực trị & Định lý Green.",
+      "type": "submission",
+      "link": "pages/grading.html",
+      "read": false,
+      "createdAt": "2026-12-06T15:41:00+07:00",
+      "updatedAt": "2026-12-06T15:41:00+07:00"
+    },
+    {
+      "id": "ntf-04",
+      "recipientUserId": "usr-admin-1",
+      "title": "Yêu cầu duyệt tài khoản sinh viên mới",
+      "message": "Phạm Lan Chi (sv.chi@e.tlu.edu.vn) vừa đăng ký tài khoản và đang chờ phê duyệt.",
+      "type": "account",
+      "link": "pages/admin-users.html",
+      "read": false,
+      "createdAt": "2026-12-06T20:11:00+07:00",
+      "updatedAt": "2026-12-06T20:11:00+07:00"
+    },
+    {
+      "id": "ntf-05",
+      "recipientUserId": "usr-sv-2",
+      "title": "Nhắc hạn nộp bài tập tuần này",
+      "message": "Bài tập Giới hạn & Tích phân cơ bản sẽ đóng vào 23:59 ngày 18/12/2026.",
+      "type": "reminder",
+      "link": "pages/practice.html",
+      "read": true,
+      "createdAt": "2026-12-06T18:00:00+07:00",
+      "updatedAt": "2026-12-06T19:00:00+07:00"
+    }
+  ],
+  "settings": [
+    {
+      "id": "set-system",
+      "scope": "system",
+      "userId": null,
+      "theme": "light",
+      "fontSize": "medium",
+      "emailNotifications": true,
+      "maintenanceMode": false,
+      "allowSelfRegistration": true,
+      "defaultGradingScale": 10,
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": "set-usr-sv-1",
+      "scope": "user",
+      "userId": "usr-sv-1",
+      "theme": "light",
+      "fontSize": "medium",
+      "emailNotifications": true,
+      "maintenanceMode": false,
+      "allowSelfRegistration": true,
+      "defaultGradingScale": 10,
+      "updatedAt": "2026-12-04T19:30:00+07:00"
+    }
+  ]
+}
